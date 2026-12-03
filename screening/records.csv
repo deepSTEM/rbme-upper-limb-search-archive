@@ -75,6 +75,7 @@ R000073,Identification of finger movements from forearm surface EMG using an aug
 R000074,Surface EMG based classification of basic hand movements using rotation forest,2018,10.1109/icaset.2018.8376887,,record excluded,outside initial 2023–2026 window
 R000075,Deep Learning based Dual Image and EMG Signal Low Back Pain Detection Methodology,2023,10.1109/icaisc58445.2023.10200870,,record excluded,outside upper-limb scope
 R000076,Human Joint Torque Modelling With MMG and EMG During Lower Limb Human-Exoskeleton Interaction,2021,10.1109/lra.2021.3097832,,record excluded,outside initial 2023–2026 window
+R000077,Sensor Fusion and Machine Learning for Seated Movement Detection With Trunk Orthosis,2024,10.1109/access.2024.3377111,,record excluded,outside upper-limb scope
 R000078,Modeling Walking Behavior of Powered Exoskeleton Based on Complex-Valued Neural Network,2018,10.1109/smc.2018.00333,,record excluded,outside initial 2023–2026 window
 R000079,Structure design for a Two-DoF myoelectric prosthetic hand to realize basic hand functions in ADLs,2015,10.1109/embc.2015.7319463,,record excluded,outside initial 2023–2026 window
 R000080,Optimal design and control of a hand exoskeleton,2010,10.1109/ramech.2010.5513211,,record excluded,outside initial 2023–2026 window
@@ -1021,6 +1022,7 @@ R001039,"A Novel Method of Combining Computer Vision, Eye-Tracking, EMG, and IMU
 R001041,Optimized Recognition Method of Surface EMG Signals Multi- Parameters Based on Different Lower Limb Motion Velocity,2018,10.1109/acirs.2018.8467256,,record excluded,outside initial 2023–2026 window
 R001042,"A stretchable, conductive rubber sensor to detect muscle contraction for prosthetic hand control",2017,10.1109/ehb.2017.7995389,,record excluded,outside initial 2023–2026 window
 R001043,A Deep Transfer Learning Approach to Reducing the Effect of Electrode Shift in EMG Pattern Recognition-Based Control,2020,10.1109/tnsre.2019.2962189,,record excluded,outside initial 2023–2026 window
+R001045,Evolving Fuzzy and Neural Network Models of Finger Dynamics for Prosthetic Hand Myoelectric-Based Control,2019,10.1109/ecai46879.2019.9042135,,record excluded,outside initial 2023–2026 window
 R001046,Reduced Daily Recalibration of Myoelectric Prosthesis Classifiers Based on Domain Adaptation,2016,10.1109/jbhi.2014.2380454,,record excluded,outside initial 2023–2026 window
 R001047,A Novel Time-Domain based Feature for EMG-PR Prosthetic and Rehabilitation Application,2019,10.1109/embc.2019.8857399,,record excluded,outside initial 2023–2026 window
 R001048,Control of a Robotic Hand Using a Tongue Control System—A Prosthesis Application,2016,10.1109/tbme.2016.2517742,,record excluded,outside initial 2023–2026 window
@@ -1689,6 +1691,7 @@ R001819,Artificial Neuronal Network for Surface EMG Signal Processing,2025,10.11
 R001820,Exploring the Relationship Between EMG Feature Space Characteristics and Control Performance in Machine Learning Myoelectric Control,2021,10.1109/tnsre.2020.3029873,,record excluded,outside initial 2023–2026 window
 R001821,Hannes Prosthesis Control Based on Regression Machine Learning Algorithms,2021,10.1109/iros51168.2021.9636391,,record excluded,outside initial 2023–2026 window
 R001822,Autonomous Slip-Prevention Grip Force Control and Its Potential in Shared Control of Robotic Prosthetic Hands,2026,10.1109/tmrb.2025.3644009,,report sought,included
+R001823,The Importance of Sensory Feedback to Enhance Embodiment During Virtual Training of Myoelectric Prostheses Users,2021,10.1109/vrw52623.2021.00270,,record excluded,outside initial 2023–2026 window
 R001824,Real-time neuromusculoskeletal model for myoelectric control of ankle prosthesis,2021,10.1109/ner49283.2021.9441257,,record excluded,outside initial 2023–2026 window
 R001825,LimbMATE: A Versatile Platform for Closed-Loop Research in Prosthetics,2025,10.1109/tnsre.2025.3573917,,report sought,included
 R001826,Time-Frequency Distribution of SEMG Pattern Recognition in Reducing Limb Position Invariant,2021,10.1109/iecbes48179.2021.9398820,,record excluded,outside initial 2023–2026 window
@@ -2121,8 +2124,9 @@ R002269,fNIRS-Based Action Detection for Lower Limb Amputees in Sit-to-Stand Tas
 R002270,Hand Gesture Classification from Surface Electromyogram Using Multi-Domain Features,2025,10.1109/i-create67590.2025.11478111,,report sought,single modality
 R002271,EMG Onset and Offset Detection via a Modified Threshold Crossings Algorithm,2022,10.1109/med54222.2022.9837229,,record excluded,outside initial 2023–2026 window
 R002272,Continuous A-Mode Ultrasound-Based Prediction of Transfemoral Amputee Prosthesis Kinematics Across Different Ambulation Tasks,2024,10.1109/tbme.2023.3292032,,record excluded,outside upper-limb scope
-R002273,A Wearable Human–Machine-Interface (HMI) System Based on Colocated EMG-pFMG Sensing for Hand Gesture Recognition,2025,10.1109/tmech.2024.3386929,,record excluded,sensor-category reassessment; individual revised reason unrecorded
+R002273,A Wearable Human–Machine-Interface (HMI) System Based on Colocated EMG-pFMG Sensing for Hand Gesture Recognition,2025,10.1109/tmech.2024.3386929,,record excluded,Author decision to exclude at screening. The specific eligibility reason was not recorded.
 R002274,Hand movements classification based on Myo armband signals,2022,10.1109/icecie55199.2022.10000349,,record excluded,outside initial 2023–2026 window
+R002275,A Wearable Human–Machine Interface (HMI) System Based on Colocated sEMG-cFMG Sensing for Hand Gesture Recognition,2026,10.1109/robosoft67810.2026.11522910,,record excluded,Author decision to exclude at screening. The specific eligibility reason was not recorded.
 R002276,"Measuring Motor Unit Discharge, Myofiber Vibration, and Haemodynamics for Enhanced Myoelectric Gesture Recognition",2023,10.1109/tim.2023.3234092,,record excluded,sensor-category reassessment; individual revised reason unrecorded
 R002278,Simultaneous and Continuous Estimation of Joint Angles Based on Surface Electromyography State-Space Model,2021,10.1109/jsen.2020.3048983,,record excluded,outside initial 2023–2026 window
 R002279,Co-Adaptive Control of Bionic Limbs via Unsupervised Adaptation of Muscle Synergies,2022,10.1109/tbme.2022.3150665,,record excluded,outside initial 2023–2026 window
@@ -2157,6 +2161,7 @@ R002309,Muscle Synergy-Driven Primary-Auxiliary Channel Selection with Multi-Sca
 R002310,Hybrid Volitional Control of a Robotic Transtibial Prosthesis using a Phase Variable Impedance Controller,2024,10.1109/icra57147.2024.10610930,,record excluded,outside upper-limb scope
 R002311,Modulation of Prosthetic Ankle Plantarflexion Through Direct Myoelectric Control of a Subject-Optimized Neuromuscular Model,2022,10.1109/lra.2022.3183762,,record excluded,outside initial 2023–2026 window
 R002312,Enhancement of Upper Limb Movement Classification based on Wiener Filtering Technique,2021,10.1109/healthcom49281.2021.9398968,,record excluded,outside initial 2023–2026 window
+R002313,Modulation of Prosthetic Ankle Plantarflexion Through Direct Myoelectric Control of a Subject-Optimized Neuromuscular Model,2022,10.1109/biorob52689.2022.9925293,,record excluded,outside initial 2023–2026 window
 R002314,Improved Gait Posture Prediction in Transfemoral Amputees with Reconstructed Shank EMG Signals,2021,10.1109/robio54168.2021.9739445,,record excluded,outside initial 2023–2026 window
 R002315,A Comparative Analysis on the Impact of Linear and Non-Linear Filtering Techniques on EMG Signal Quality of Transhumeral Amputees,2021,10.1109/metroind4.0iot51437.2021.9488516,,record excluded,outside initial 2023–2026 window
 R002316,Surgically Implanted Electrodes Enable Real-Time Finger and Grasp Pattern Recognition for Prosthetic Hands,2022,10.1109/tro.2022.3170720,,record excluded,outside initial 2023–2026 window
@@ -2510,6 +2515,7 @@ R002818,Muscle Fatigue-Aware Controller for a Semi-Rigid Knee Exoskeleton,2026,1
 R002820,"AGREE: an upper-limb robotic platform for personalized rehabilitation, concept and clinical study design",2022,10.1109/icorr55369.2022.9896569,,record excluded,outside initial 2023–2026 window
 R002826,Terrain-Aware Stride-Level Human Hip Joint Angle Forecasting via Vision and Kinematics Fusion,2024,10.1109/lra.2024.3430870,,record excluded,outside upper-limb scope
 R002827,ANFIS to estimate damping coefficient from EMG to optimize the interaction force,2016,10.1109/microcom.2016.7522589,,record excluded,outside initial 2023–2026 window
+R002828,ANFIS to estimate damping coefficient from EMG to optimize the interaction force,2016,10.1109/fuzz-ieee.2016.7737772,,record excluded,outside initial 2023–2026 window
 R002830,Physical Fatigue Evaluation Using Muscle Modeling,2025,10.1109/icce63647.2025.10930113,,record excluded,body region previously unclear; author confirmed exclusion
 R002831,Position Control of Active Orthotic Glove using 3D-Printed Integrated Sensors and Voice Control for Enhanced Musculoskeletal Rehabilitation,2025,10.1109/dcas65331.2025.11045455,,record excluded,explicit exoskeleton application
 R002832,Self-Help Devices for Quadriplegic Population: A Systematic Literature Review,2019,10.1109/tnsre.2019.2901399,,record excluded,outside initial 2023–2026 window
@@ -4153,6 +4159,7 @@ R006872,Design of Intent Recognition System in a Prosthetic Leg for Automatic Sw
 R006874,Virtual Training System for Mechanical Transhumeral Prostheses,2020,10.1007/978-3-030-30648-9_112,,record excluded,outside initial 2023–2026 window
 R006877,Effect of muscle length changes on classification of EMG for prosthesis control,2013,10.1504/ijbet.2013.057929,,record excluded,outside initial 2023–2026 window
 R006880,Myoelectric control strategies for a human upper limb prosthesis,2012,,,record excluded,outside initial 2023–2026 window
+R006881,Modeling and visualization of classification-based control schemes for upper limb prostheses,2013,10.2298/csis120601007a,,record excluded,outside initial 2023–2026 window
 R006887,Identifying user suitability in sEMG based hand prosthesis using neural networks,2019,10.2174/1574362413666180604100542,,record excluded,outside initial 2023–2026 window
 R006888,Development of a Surface Muscle Pressure Monitoring System for Wearable Robotic Devices,2019,10.1109/mercon.2019.8818761,,record excluded,outside initial 2023–2026 window
 R006890,The evolution of functional hand replacement: From iron prostheses to hand transplantation,2014,10.1177/229255031402200111,,record excluded,outside initial 2023–2026 window

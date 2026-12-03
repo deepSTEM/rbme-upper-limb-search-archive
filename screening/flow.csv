@@ -1,10 +1,10 @@
 source,stage,count
 database,logged hits summed across 15 streams,6434
 database,imported rows in 21 export files,8852
-database,duplicate rows removed,3998
-database,cover or contents records removed,2
-database,records screened,4852
-database,records excluded before full-text retrieval,4460
+database,duplicate rows removed,3989
+database,cover or contents records removed,4
+database,records screened,4859
+database,records excluded before full-text retrieval,4467
 database,reports sought,392
 database,reports not retrieved,9
 database,reports assessed,383

@@ -75,7 +75,7 @@ R000073,IEEE_Xplore_export_Jun 17-2026_Q1.csv,10.1109/sii.2017.8279278,,R000073,
 R000074,IEEE_Xplore_export_Jun 17-2026_Q1.csv,10.1109/icaset.2018.8376887,,R000074,screened,
 R000075,IEEE_Xplore_export_Jun 17-2026_Q1.csv,10.1109/icaisc58445.2023.10200870,,R000075,screened,
 R000076,IEEE_Xplore_export_Jun 17-2026_Q1.csv,10.1109/lra.2021.3097832,,R000076,screened,
-R000077,IEEE_Xplore_export_Jun 17-2026_Q1.csv,10.1109/access.2024.3377111,,R000054,duplicate,doi_exact; title_similarity_100.0
+R000077,IEEE_Xplore_export_Jun 17-2026_Q1.csv,10.1109/access.2024.3377111,,R000077,screened,doi_exact; title_similarity_100.0
 R000078,IEEE_Xplore_export_Jun 17-2026_Q1.csv,10.1109/smc.2018.00333,,R000078,screened,
 R000079,IEEE_Xplore_export_Jun 17-2026_Q1.csv,10.1109/embc.2015.7319463,,R000079,screened,
 R000080,IEEE_Xplore_export_Jun 17-2026_Q1.csv,10.1109/ramech.2010.5513211,,R000080,screened,
@@ -1043,7 +1043,7 @@ R001041,IEEE_Xplore_export_Jun 17-2026_Q22.csv,10.1109/acirs.2018.8467256,,R0010
 R001042,IEEE_Xplore_export_Jun 17-2026_Q22.csv,10.1109/ehb.2017.7995389,,R001042,screened,
 R001043,IEEE_Xplore_export_Jun 17-2026_Q22.csv,10.1109/tnsre.2019.2962189,,R001043,screened,
 R001044,IEEE_Xplore_export_Jun 17-2026_Q22.csv,10.1109/tmech.2014.2360119,,R000517,duplicate,doi_exact; title_similarity_100.0
-R001045,IEEE_Xplore_export_Jun 17-2026_Q22.csv,10.1109/ecai46879.2019.9042135,,R001012,duplicate,title_similarity_100.0
+R001045,IEEE_Xplore_export_Jun 17-2026_Q22.csv,10.1109/ecai46879.2019.9042135,,R001045,screened,title_similarity_100.0
 R001046,IEEE_Xplore_export_Jun 17-2026_Q22.csv,10.1109/jbhi.2014.2380454,,R001046,screened,
 R001047,IEEE_Xplore_export_Jun 17-2026_Q22.csv,10.1109/embc.2019.8857399,,R001047,screened,
 R001048,IEEE_Xplore_export_Jun 17-2026_Q22.csv,10.1109/tbme.2016.2517742,,R001048,screened,
@@ -1821,7 +1821,7 @@ R001819,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/blackseacom65655.2025.111
 R001820,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/tnsre.2020.3029873,,R001820,screened,
 R001821,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/iros51168.2021.9636391,,R001821,screened,
 R001822,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/tmrb.2025.3644009,,R001822,screened,
-R001823,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/vrw52623.2021.00270,,R001784,duplicate,doi_exact; title_similarity_100.0
+R001823,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/vrw52623.2021.00270,,R001823,screened,doi_exact; title_similarity_100.0
 R001824,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/ner49283.2021.9441257,,R001824,screened,
 R001825,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/tnsre.2025.3573917,,R001825,screened,
 R001826,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/iecbes48179.2021.9398820,,R001826,screened,
@@ -2273,7 +2273,7 @@ R002271,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/med54222.2022.9837229,,R0
 R002272,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/tbme.2023.3292032,,R002272,screened,
 R002273,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/tmech.2024.3386929,,R002273,screened,
 R002274,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/icecie55199.2022.10000349,,R002274,screened,
-R002275,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/robosoft67810.2026.11522910,,R002273,duplicate,author-directed merge
+R002275,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/robosoft67810.2026.11522910,,R002275,screened,author-directed merge
 R002276,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/tim.2023.3234092,,R002276,screened,
 R002277,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/icorr58425.2023.10304728,,R000428,duplicate,doi_exact; title_similarity_100.0
 R002278,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/jsen.2020.3048983,,R002278,screened,
@@ -2311,7 +2311,7 @@ R002309,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/icbip66535.2025.11284475,
 R002310,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/icra57147.2024.10610930,,R002310,screened,
 R002311,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/lra.2022.3183762,,R002311,screened,
 R002312,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/healthcom49281.2021.9398968,,R002312,screened,
-R002313,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/biorob52689.2022.9925293,,R002311,duplicate,doi_exact; title_similarity_100.0
+R002313,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/biorob52689.2022.9925293,,R002313,screened,doi_exact; title_similarity_100.0
 R002314,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/robio54168.2021.9739445,,R002314,screened,
 R002315,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/metroind4.0iot51437.2021.9488516,,R002315,screened,
 R002316,IEEE_Xplore_export_Jun 17-2026_Q23.csv,10.1109/tro.2022.3170720,,R002316,screened,
@@ -2566,7 +2566,7 @@ R002564,IEEE_Xplore_export_Jun 17-2026_Q4.csv,10.1109/tie.2019.2920595,,R002564,
 R002565,IEEE_Xplore_export_Jun 17-2026_Q4.csv,10.1109/ictai.2014.98,,R000949,duplicate,doi_exact; title_similarity_100.0
 R002566,IEEE_Xplore_export_Jun 17-2026_Q4.csv,10.1109/embc44109.2020.9175340,,R002566,screened,
 R002567,IEEE_Xplore_export_Jun 17-2026_Q4.csv,10.1109/tbme.2016.2565690,,R002567,screened,
-R002568,IEEE_Xplore_export_Jun 17-2026_Q4.csv,10.1109/ibiomed.2016.7869804,,R000444,duplicate,title_similarity_100.0
+R002568,IEEE_Xplore_export_Jun 17-2026_Q4.csv,10.1109/ibiomed.2016.7869804,,R002568,cover_or_contents,title_similarity_100.0
 R002569,IEEE_Xplore_export_Jun 17-2026_Q4.csv,10.1109/brc.2014.6880952,,R000960,duplicate,doi_exact; title_similarity_100.0
 R002570,IEEE_Xplore_export_Jun 17-2026_Q5.csv,10.1109/ccdc.2016.7531457,,R002570,screened,
 R002571,IEEE_Xplore_export_Jun 17-2026_Q5.csv,10.1109/crc52766.2021.9620139,,R002571,screened,
@@ -2706,7 +2706,7 @@ R002704,IEEE_Xplore_export_Jun 17-2026_Q5.csv,10.1109/brc.2013.6487515,,R002704,
 R002705,IEEE_Xplore_export_Jun 17-2026_Q5.csv,10.1109/jsen.2025.3628553,,R002705,screened,
 R002706,IEEE_Xplore_export_Jun 17-2026_Q5.csv,10.1109/lra.2025.3632757,,R002706,screened,
 R002707,IEEE_Xplore_export_Jun 17-2026_Q5.csv,10.1109/jsen.2026.3678826,,R002707,screened,
-R002708,IEEE_Xplore_export_Jun 17-2026_Q5.csv,10.1109/iceiec.2013.6835522,,R000960,duplicate,doi_exact; title_similarity_100.0
+R002708,IEEE_Xplore_export_Jun 17-2026_Q5.csv,10.1109/iceiec.2013.6835522,,R002708,cover_or_contents,doi_exact; title_similarity_100.0
 R002709,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/icas49788.2021.9551190,,R000037,duplicate,doi_exact; title_similarity_100.0
 R002710,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/lra.2023.3330678,,R000006,duplicate,doi_exact; title_similarity_100.0
 R002711,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/icarce55724.2022.10046620,,R002711,screened,
@@ -2826,7 +2826,7 @@ R002824,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/icscn67106.2025.11308450,,
 R002825,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/tase.2025.3552446,,R000417,duplicate,doi_exact; title_similarity_100.0
 R002826,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/lra.2024.3430870,,R002826,screened,
 R002827,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/microcom.2016.7522589,,R002827,screened,
-R002828,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/fuzz-ieee.2016.7737772,,R002827,duplicate,doi_exact; title_similarity_100.0
+R002828,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/fuzz-ieee.2016.7737772,,R002828,screened,doi_exact; title_similarity_100.0
 R002829,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/tsmc.2025.3555598,,R002342,duplicate,doi_exact; title_similarity_100.0
 R002830,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/icce63647.2025.10930113,,R002830,screened,
 R002831,IEEE_Xplore_export_Jun 17-2026_Q6.csv,10.1109/dcas65331.2025.11045455,,R002831,screened,
@@ -5081,7 +5081,7 @@ R005079,scopus_export_Jun 17-2026_S1.bib,10.1109/embc58623.2025.11253221,,R00507
 R005080,scopus_export_Jun 17-2026_S1.bib,10.1109/lsens.2022.3147518,,R001908,duplicate,doi_exact; title_similarity_100.0
 R005081,scopus_export_Jun 17-2026_S1.bib,10.1115/1.4047438,,R006160,duplicate,doi_exact; title_similarity_100.0
 R005082,scopus_export_Jun 17-2026_S1.bib,10.1016/j.rineng.2025.106602,,R006161,duplicate,doi_exact; title_similarity_100.0
-R005083,scopus_export_Jun 17-2026_S1.bib,10.1109/biorob52689.2022.9925293,,R002311,duplicate,doi_exact; title_similarity_100.0
+R005083,scopus_export_Jun 17-2026_S1.bib,10.1109/biorob52689.2022.9925293,,R002313,duplicate,doi_exact; title_similarity_100.0
 R005084,scopus_export_Jun 17-2026_S1.bib,,,R006163,duplicate,title_similarity_100.0
 R005085,scopus_export_Jun 17-2026_S1.bib,10.1016/j.bspc.2024.107441,,R006164,duplicate,doi_exact; title_similarity_100.0
 R005086,scopus_export_Jun 17-2026_S1.bib,10.1109/access.2023.3267674,,R001800,duplicate,doi_exact; title_similarity_100.0
@@ -5131,7 +5131,7 @@ R005129,scopus_export_Jun 17-2026_S1.bib,10.1016/j.eswa.2024.124373,,R006208,dup
 R005130,scopus_export_Jun 17-2026_S1.bib,,,R006209,duplicate,title_similarity_100.0
 R005131,scopus_export_Jun 17-2026_S1.bib,10.1109/gcce65946.2025.11275498,,R001738,duplicate,doi_exact; title_similarity_100.0
 R005132,scopus_export_Jun 17-2026_S1.bib,10.1109/tai.2021.3091038,,R001882,duplicate,doi_exact; title_similarity_100.0
-R005133,scopus_export_Jun 17-2026_S1.bib,10.1109/vrw52623.2021.00270,,R001784,duplicate,doi_exact; title_similarity_100.0
+R005133,scopus_export_Jun 17-2026_S1.bib,10.1109/vrw52623.2021.00270,,R001823,duplicate,doi_exact; title_similarity_100.0
 R005134,scopus_export_Jun 17-2026_S1.bib,10.1007/978-3-031-49407-9_12,,R006213,duplicate,doi_exact; title_similarity_100.0
 R005135,scopus_export_Jun 17-2026_S1.bib,10.1097/pxr.0000000000000166,,R006214,duplicate,doi_exact; title_similarity_100.0
 R005136,scopus_export_Jun 17-2026_S1.bib,10.1109/icorr58425.2023.10304730,,R002323,duplicate,doi_exact; title_similarity_100.0
@@ -5800,7 +5800,7 @@ R005798,scopus_export_Jun 17-2026_S1.bib,10.1504/ijbet.2013.057929,,R006877,dupl
 R005799,scopus_export_Jun 17-2026_S1.bib,10.1088/1757-899x/671/1/012064,,R004493,duplicate,doi_exact; title_similarity_100.0
 R005800,scopus_export_Jun 17-2026_S1.bib,10.1109/cbs.2018.8612285,,R000986,duplicate,doi_exact; title_similarity_100.0
 R005801,scopus_export_Jun 17-2026_S1.bib,,,R006880,duplicate,title_similarity_100.0
-R005802,scopus_export_Jun 17-2026_S1.bib,10.2298/csis120601007a,,R000822,duplicate,doi_exact; title_similarity_100.0
+R005802,scopus_export_Jun 17-2026_S1.bib,10.2298/csis120601007a,,R006881,duplicate,doi_exact; title_similarity_100.0
 R005803,scopus_export_Jun 17-2026_S1.bib,10.1109/iccar49639.2020.9107986,,R001221,duplicate,doi_exact; title_similarity_100.0
 R005804,scopus_export_Jun 17-2026_S1.bib,10.1109/biorob.2016.7523769,,R001370,duplicate,doi_exact; title_similarity_100.0
 R005805,scopus_export_Jun 17-2026_S1.bib,10.1109/icit.2015.7125342,,R000695,duplicate,doi_exact; title_similarity_100.0
@@ -6160,7 +6160,7 @@ R006158,scopus_export_Jun 17-2026_S1.csv,10.1109/embc58623.2025.11253221,,R00507
 R006159,scopus_export_Jun 17-2026_S1.csv,10.1109/lsens.2022.3147518,,R001908,duplicate,doi_exact; title_similarity_100.0
 R006160,scopus_export_Jun 17-2026_S1.csv,10.1115/1.4047438,,R006160,screened,
 R006161,scopus_export_Jun 17-2026_S1.csv,10.1016/j.rineng.2025.106602,,R006161,screened,
-R006162,scopus_export_Jun 17-2026_S1.csv,10.1109/biorob52689.2022.9925293,,R002311,duplicate,doi_exact; title_similarity_100.0
+R006162,scopus_export_Jun 17-2026_S1.csv,10.1109/biorob52689.2022.9925293,,R002313,duplicate,doi_exact; title_similarity_100.0
 R006163,scopus_export_Jun 17-2026_S1.csv,,,R006163,screened,
 R006164,scopus_export_Jun 17-2026_S1.csv,10.1016/j.bspc.2024.107441,,R006164,screened,
 R006165,scopus_export_Jun 17-2026_S1.csv,10.1109/access.2023.3267674,,R001800,duplicate,doi_exact; title_similarity_100.0
@@ -6210,7 +6210,7 @@ R006208,scopus_export_Jun 17-2026_S1.csv,10.1016/j.eswa.2024.124373,,R006208,scr
 R006209,scopus_export_Jun 17-2026_S1.csv,,,R006209,screened,
 R006210,scopus_export_Jun 17-2026_S1.csv,10.1109/gcce65946.2025.11275498,,R001738,duplicate,doi_exact; title_similarity_100.0
 R006211,scopus_export_Jun 17-2026_S1.csv,10.1109/tai.2021.3091038,,R001882,duplicate,doi_exact; title_similarity_100.0
-R006212,scopus_export_Jun 17-2026_S1.csv,10.1109/vrw52623.2021.00270,,R001784,duplicate,doi_exact; title_similarity_100.0
+R006212,scopus_export_Jun 17-2026_S1.csv,10.1109/vrw52623.2021.00270,,R001823,duplicate,doi_exact; title_similarity_100.0
 R006213,scopus_export_Jun 17-2026_S1.csv,10.1007/978-3-031-49407-9_12,,R006213,screened,
 R006214,scopus_export_Jun 17-2026_S1.csv,10.1097/pxr.0000000000000166,,R006214,screened,
 R006215,scopus_export_Jun 17-2026_S1.csv,10.1109/icorr58425.2023.10304730,,R002323,duplicate,doi_exact; title_similarity_100.0
@@ -6879,7 +6879,7 @@ R006877,scopus_export_Jun 17-2026_S1.csv,10.1504/ijbet.2013.057929,,R006877,scre
 R006878,scopus_export_Jun 17-2026_S1.csv,10.1088/1757-899x/671/1/012064,,R004493,duplicate,doi_exact; title_similarity_100.0
 R006879,scopus_export_Jun 17-2026_S1.csv,10.1109/cbs.2018.8612285,,R000986,duplicate,doi_exact; title_similarity_100.0
 R006880,scopus_export_Jun 17-2026_S1.csv,,,R006880,screened,
-R006881,scopus_export_Jun 17-2026_S1.csv,10.2298/csis120601007a,,R000822,duplicate,doi_exact; title_similarity_100.0
+R006881,scopus_export_Jun 17-2026_S1.csv,10.2298/csis120601007a,,R006881,screened,doi_exact; title_similarity_100.0
 R006882,scopus_export_Jun 17-2026_S1.csv,10.1109/iccar49639.2020.9107986,,R001221,duplicate,doi_exact; title_similarity_100.0
 R006883,scopus_export_Jun 17-2026_S1.csv,10.1109/biorob.2016.7523769,,R001370,duplicate,doi_exact; title_similarity_100.0
 R006884,scopus_export_Jun 17-2026_S1.csv,10.1109/icit.2015.7125342,,R000695,duplicate,doi_exact; title_similarity_100.0
@@ -7143,7 +7143,7 @@ R007141,scopus_export_Jun 17-2026_S2.bib,10.31577/cai_2024_6_1372,,R007313,dupli
 R007142,scopus_export_Jun 17-2026_S2.bib,10.1109/biocas54905.2022.9948571,,R001816,duplicate,doi_exact; title_similarity_100.0
 R007143,scopus_export_Jun 17-2026_S2.bib,10.1177/1729881420974295,,R007315,duplicate,doi_exact; title_similarity_100.0
 R007144,scopus_export_Jun 17-2026_S2.bib,10.1016/j.eswa.2012.02.192,,R006537,duplicate,doi_exact; title_similarity_100.0
-R007145,scopus_export_Jun 17-2026_S2.bib,10.1109/access.2024.3377111,,R000054,duplicate,doi_exact; title_similarity_100.0
+R007145,scopus_export_Jun 17-2026_S2.bib,10.1109/access.2024.3377111,,R000077,duplicate,doi_exact; title_similarity_100.0
 R007146,scopus_export_Jun 17-2026_S2.bib,10.1109/tim.2025.3562991,,R007318,duplicate,doi_exact; title_similarity_100.0
 R007147,scopus_export_Jun 17-2026_S2.bib,10.1109/aim55361.2024.10637110,,R002594,duplicate,doi_exact; title_similarity_100.0
 R007148,scopus_export_Jun 17-2026_S2.bib,10.1109/icccnt56998.2023.10306915,,R000097,duplicate,doi_exact; title_similarity_100.0
@@ -7315,7 +7315,7 @@ R007313,scopus_export_Jun 17-2026_S2.csv,10.31577/cai_2024_6_1372,,R007313,scree
 R007314,scopus_export_Jun 17-2026_S2.csv,10.1109/biocas54905.2022.9948571,,R001816,duplicate,doi_exact; title_similarity_100.0
 R007315,scopus_export_Jun 17-2026_S2.csv,10.1177/1729881420974295,,R007315,screened,
 R007316,scopus_export_Jun 17-2026_S2.csv,10.1016/j.eswa.2012.02.192,,R006537,duplicate,doi_exact; title_similarity_100.0
-R007317,scopus_export_Jun 17-2026_S2.csv,10.1109/access.2024.3377111,,R000054,duplicate,doi_exact; title_similarity_100.0
+R007317,scopus_export_Jun 17-2026_S2.csv,10.1109/access.2024.3377111,,R000077,duplicate,doi_exact; title_similarity_100.0
 R007318,scopus_export_Jun 17-2026_S2.csv,10.1109/tim.2025.3562991,,R007318,screened,
 R007319,scopus_export_Jun 17-2026_S2.csv,10.1109/aim55361.2024.10637110,,R002594,duplicate,doi_exact; title_similarity_100.0
 R007320,scopus_export_Jun 17-2026_S2.csv,10.1109/icccnt56998.2023.10306915,,R000097,duplicate,doi_exact; title_similarity_100.0
@@ -7726,7 +7726,7 @@ R007724,scopus_export_Jun 17-2026_S3.bib,10.47197/retos.v61.109799,,R008477,dupl
 R007725,scopus_export_Jun 17-2026_S3.bib,10.3390/s22155708,,R008478,duplicate,doi_exact; title_similarity_100.0
 R007726,scopus_export_Jun 17-2026_S3.bib,10.1016/j.compag.2024.108820,,R008479,duplicate,doi_exact; title_similarity_100.0
 R007727,scopus_export_Jun 17-2026_S3.bib,10.1109/cisp-bmei68103.2025.11259339,,R008480,duplicate,doi_exact; title_similarity_100.0
-R007728,scopus_export_Jun 17-2026_S3.bib,10.1109/access.2024.3377111,,R000054,duplicate,doi_exact; title_similarity_100.0
+R007728,scopus_export_Jun 17-2026_S3.bib,10.1109/access.2024.3377111,,R000077,duplicate,doi_exact; title_similarity_100.0
 R007729,scopus_export_Jun 17-2026_S3.bib,10.3390/app12104993,,R008482,duplicate,doi_exact; title_similarity_100.0
 R007730,scopus_export_Jun 17-2026_S3.bib,,,R008459,duplicate,doi_exact; title_similarity_100.0
 R007731,scopus_export_Jun 17-2026_S3.bib,10.1016/j.jbiomech.2021.110317,,R008484,duplicate,doi_exact; title_similarity_100.0
@@ -8479,7 +8479,7 @@ R008477,scopus_export_Jun 17-2026_S3.csv,10.47197/retos.v61.109799,,R008477,scre
 R008478,scopus_export_Jun 17-2026_S3.csv,10.3390/s22155708,,R008478,screened,
 R008479,scopus_export_Jun 17-2026_S3.csv,10.1016/j.compag.2024.108820,,R008479,screened,
 R008480,scopus_export_Jun 17-2026_S3.csv,10.1109/cisp-bmei68103.2025.11259339,,R008480,screened,
-R008481,scopus_export_Jun 17-2026_S3.csv,10.1109/access.2024.3377111,,R000054,duplicate,doi_exact; title_similarity_100.0
+R008481,scopus_export_Jun 17-2026_S3.csv,10.1109/access.2024.3377111,,R000077,duplicate,doi_exact; title_similarity_100.0
 R008482,scopus_export_Jun 17-2026_S3.csv,10.3390/app12104993,,R008482,screened,
 R008483,scopus_export_Jun 17-2026_S3.csv,,,R008459,duplicate,doi_exact; title_similarity_100.0
 R008484,scopus_export_Jun 17-2026_S3.csv,10.1016/j.jbiomech.2021.110317,,R008484,screened,

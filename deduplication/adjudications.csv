@@ -1,12 +1,12 @@
-representative_id,doi_variants,already_merged_in_original_map,basis
-R000054,10.1109/ICKECS65700.2025.11034928 | 10.1109/ACCESS.2024.3377111,true,Author-directed reconciliation; bibliographic identity not independently confirmed.
-R000444,10.1109/ICICPI.2016.7859658 | 10.1109/IBIOMED.2016.7869804,true,Author-directed reconciliation; bibliographic identity not independently confirmed.
-R000668,10.1109/ICAETR.2014.7012864 | 10.1109/ICAETR.2014.7012903,true,Author-directed reconciliation; bibliographic identity not independently confirmed.
-R000822,10.1109/ECBS.2012.32 | 10.2298/CSIS120601007A,true,Author-directed reconciliation; bibliographic identity not independently confirmed.
-R000960,10.1109/BRC.2014.6880952 | 10.1109/ICEIEC.2013.6835522,true,Author-directed reconciliation; bibliographic identity not independently confirmed.
-R001012,10.1109/ECAI46879.2019.9042090 | 10.1109/ECAI46879.2019.9042135,true,Author-directed reconciliation; bibliographic identity not independently confirmed.
-R001784,10.1109/VRW52623.2021.00161 | 10.1109/VRW52623.2021.00270,true,Author-directed reconciliation; bibliographic identity not independently confirmed.
-R002311,10.1109/LRA.2022.3183762 | 10.1109/BioRob52689.2022.9925293,true,Author-directed reconciliation; bibliographic identity not independently confirmed.
-R002397,10.1109/ESSCIRC53450.2021.9567774 | 10.1109/ESSDERC53440.2021.9631787,true,Author-directed reconciliation; bibliographic identity not independently confirmed.
-R002827,10.1109/MicroCom.2016.7522589 | 10.1109/FUZZ-IEEE.2016.7737772,true,Author-directed reconciliation; bibliographic identity not independently confirmed.
-R002273,10.1109/TMECH.2024.3386929 | 10.1109/RoboSoft67810.2026.11522910,false,Author-directed reconciliation; bibliographic identity not independently confirmed.
+historical_representative_id,doi_variants,already_merged_in_original_map,current_decision,current_representative_ids,basis
+R000054,10.1109/ICKECS65700.2025.11034928 | 10.1109/ACCESS.2024.3377111,true,separate publications,R000054 | R000077,Different author teams. The 2025 ICKECS paper and the 2024 IEEE Access article are separate publications on trunk orthoses.
+R000444,10.1109/ICICPI.2016.7859658 | 10.1109/IBIOMED.2016.7869804,true,separate publications,R000444 | R002568,"Front covers of two different 2016 conference proceedings, ICICPI and IBIOMED. Remove each as non-research material."
+R000668,10.1109/ICAETR.2014.7012864 | 10.1109/ICAETR.2014.7012903,true,retain one report,R000668,"Same author, title, conference, year, page range (1–6) and normalized abstract. Retain the historical single-report mapping for the two index entries. Full-text identity was not independently established."
+R000822,10.1109/ECBS.2012.32 | 10.2298/CSIS120601007A,true,separate publications,R000822 | R006881,2012 ECBS proceedings paper (pp. 188–194) and 2013 Computer Science and Information Systems journal article (pp. 349–367). Both precede the review window.
+R000960,10.1109/BRC.2014.6880952 | 10.1109/ICEIEC.2013.6835522,true,separate publications,R000960 | R002708,"Tables of contents for two different proceedings, BRC 2014 and ICEIEC 2013. Remove each as non-research material."
+R001012,10.1109/ECAI46879.2019.9042090 | 10.1109/ECAI46879.2019.9042135,true,separate publications,R001012 | R001045,The ECAI 2019 records have different abstracts and document lengths: eight-page paper and one-page item. Both precede the review window.
+R001784,10.1109/VRW52623.2021.00161 | 10.1109/VRW52623.2021.00270,true,separate publications,R001784 | R001823,Separate 2021 VRW items at p. 558 and pp. 770–771 with different abstracts. Both precede the review window.
+R002311,10.1109/LRA.2022.3183762 | 10.1109/BioRob52689.2022.9925293,true,separate publications,R002311 | R002313,"Separate RA-L journal and BioRob proceedings publications, with related content and different publication details. Both appeared in 2022."
+R002397,10.1109/ESSCIRC53450.2021.9567774 | 10.1109/ESSDERC53440.2021.9631787,true,retain one report,R002397,"The two 2021 proceedings index the same joint plenary with identical title, authors, abstract and pages (15–20). Source: https://cris.vub.be/ws/portalfiles/portal/74813314/ESSDERC2021_ConferenceGuide.pdf"
+R002827,10.1109/MicroCom.2016.7522589 | 10.1109/FUZZ-IEEE.2016.7737772,true,separate publications,R002827 | R002828,"Separate MicroCom and FUZZ-IEEE proceedings publications in 2016, pp. 1–6 and 818–823 respectively. Both precede the review window."
+R002273,10.1109/TMECH.2024.3386929 | 10.1109/RoboSoft67810.2026.11522910,false,separate publications,R002273 | R002275,Separate hand-gesture reports: a pressure-based FMG journal paper with seven gestures and a capacitive FMG conference paper with six. The authors excluded both at screening. The specific eligibility reason for each was not recorded.

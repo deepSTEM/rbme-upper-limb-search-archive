@@ -18,11 +18,26 @@ included = read("reports/included.csv")
 restored = read("screening/restored-2023.csv")
 assert len(log) == 15 and sum(int(row["Records found"]) for row in log) == 6434
 assert len(exports) == 21 and sum(int(row["imported_rows"]) for row in exports) == len(imported) == 8852
-assert Counter(row["action"] for row in imported) == {"screened": 4852, "duplicate": 3998, "cover_or_contents": 2}
+assert Counter(row["action"] for row in imported) == {"screened": 4859, "duplicate": 3989, "cover_or_contents": 4}
 assert {row["record_id"] for row in screened} == {row["import_id"] for row in imported if row["action"] == "screened"}
+representatives = {row["import_id"]: row for row in imported if row["action"] != "duplicate"}
+assert len(representatives) == 4863
+assert all(row["representative_id"] in representatives for row in imported)
+assert all(k == row["representative_id"] for k, row in representatives.items())
+decisions = read("deduplication/adjudications.csv")
+assert Counter(row["current_decision"] for row in decisions) == {"separate publications": 9, "retain one report": 2}
+for decision in decisions:
+    ids = decision["current_representative_ids"].split(" | ")
+    assert all(k in representatives for k in ids)
+    assert len(ids) == (2 if decision["current_decision"] == "separate publications" else 1)
+selected_screening = {row["record_id"]: row for row in screened}
+for record_id in ["R002273", "R002275"]:
+    assert representatives[record_id]["action"] == "screened"
+    assert selected_screening[record_id]["disposition"] == "record excluded"
+    assert "reason was not recorded" in selected_screening[record_id]["reason_or_final_outcome"]
 db = [row for row in full if row["source"] == "database"]
 other = [row for row in full if row["source"] != "database"]
-assert len(screened) - len(db) == 4460
+assert len(screened) - len(db) == 4467
 assert {row["database_record_id"] for row in db} == {row["record_id"] for row in screened if row["disposition"] == "report sought"}
 assert Counter(row["branch"] for row in db) == {"2024–2026": 371, "2023": 21}
 assert Counter(row["final_disposition"] for row in db) == {
@@ -36,6 +51,13 @@ assert len(included) == len({row["doi"].lower() for row in included}) == 88
 assert {row["inventory_id"] for row in full if row["final_disposition"] == "included"} == {row["inventory_id"] for row in included}
 common = [row for row in included if row["in_2025_2026_subset"] == "true"]
 assert len(common) == 66
+flow_counts = {(r["source"], r["stage"]): int(r["count"]) for r in read("screening/flow.csv")}
+import_counts = Counter(r["action"] for r in imported)
+assert flow_counts["database", "duplicate rows removed"] == import_counts["duplicate"]
+assert flow_counts["database", "cover or contents records removed"] == import_counts["cover_or_contents"]
+assert flow_counts["database", "records screened"] == len(screened)
+assert flow_counts["database", "records excluded before full-text retrieval"] == len(screened) - len(db)
+assert len([r for r in screened if r["year"] in {"2023","2024","2025","2026"}]) == 1619
 for label, cohort in [("All included", included), ("Common window", common)]:
     print(label, len(cohort), dict(Counter(row["anatomical_group"] for row in cohort)))
 print("All search, screening and full-text counts passed.")
