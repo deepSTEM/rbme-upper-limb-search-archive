@@ -1,0 +1,697 @@
+﻿Date,Database,Platform,Search string,Filters used,Records found,Export file,Notes
+17-06-2026,Scopus,Scopus.com / Elsevier Scopus,"TITLE-ABS-KEY(
+    (
+        semg OR emg OR electromyograph* OR myoelectric*
+        OR eeg OR electroencephalograph* OR eog
+        OR fnirs OR nirs
+        OR ultrasound OR sonomyograph*
+        OR mechanomyograph* OR mmg
+        OR biosignal* OR ""physiological signal*"" OR ""biological signal*""
+        OR ""skin conductance"" OR ""pressure-related sensing""
+    )
+    AND
+    (
+        ""machine learning"" OR ""deep learning"" OR ""artificial intelligence""
+        OR ""neural network*"" OR cnn OR lstm OR gru OR transformer*
+        OR ""sensor fusion"" OR ""multimodal fusion"" OR ""multi-modal fusion""
+        OR ""data fusion"" OR ""feature fusion"" OR ""intention recognition""
+        OR ""motion prediction"" OR ""motion estimation""
+        OR ""adaptive computational model""
+    )
+    AND
+    (
+        ""wearable robot*"" OR exoskeleton* OR prosthe* OR orthos*
+        OR ""assistive robot*"" OR ""rehabilitation robot*""
+        OR ""robotic glove*""
+    )
+    AND
+    (
+        ""human-robot interaction"" OR ""human robot interaction""
+        OR ""human-robot cooperation"" OR ""human robot cooperation""
+        OR ""shared control"" OR ""assist-as-needed""
+        OR ""adaptive assistance"" OR ""intention-aware""
+        OR ""user-adaptive"" OR ""natural control""
+        OR ""volitional control"" OR ""closed-loop control""
+    )
+)
+AND NOT TITLE-ABS-KEY(
+    (
+        ""patient training"" OR ""muscle training"" OR ""exercise training""
+        OR ""motor training"" OR ""practice protocol"" OR ""training protocol""
+        OR ""rehabilitation protocol"" OR ""therapy protocol""
+    )
+    OR
+    (
+        (""soft robot*"" W/3 design)
+        OR (""soft robot*"" W/3 manufactur*)
+        OR (""soft robot*"" W/3 fabrication)
+        OR (""soft robot*"" W/3 material*)
+        OR (""soft robot*"" W/3 structure*)
+        OR (""soft robot*"" W/3 actuator*)
+        OR (""soft robotics"" W/3 design)
+        OR (""soft robotics"" W/3 manufactur*)
+        OR (""soft robotics"" W/3 fabrication)
+        OR (""soft robotics"" W/3 material*)
+        OR (""soft actuator*"" W/3 design)
+        OR (""soft actuator*"" W/3 manufactur*)
+        OR (""soft actuator*"" W/3 fabrication)
+        OR (""soft actuator*"" W/3 material*)
+        OR (""pneumatic actuator*"" W/3 design)
+        OR (""pneumatic actuator*"" W/3 manufactur*)
+        OR (""pneumatic actuator*"" W/3 fabrication)
+        OR (""pneumatic actuator*"" W/3 material*)
+        OR (""silicone actuator*"" W/3 design)
+        OR (""silicone actuator*"" W/3 fabrication)
+        OR (""elastomer actuator*"" W/3 design)
+        OR (""elastomer actuator*"" W/3 fabrication)
+    )
+    OR
+    (
+        (prosthe* W/3 design)
+        OR (prosthe* W/3 manufactur*)
+        OR (prosthe* W/3 fabrication)
+        OR (prosthe* W/3 material*)
+        OR (prosthe* W/3 structure*)
+        OR (prosthe* W/3 mechanism*)
+        OR (prosthe* W/3 ""3d print*"")
+        OR (prosthe* W/3 ""3-d print*"")
+        OR (""prosthetic arm*"" W/3 design)
+        OR (""prosthetic arm*"" W/3 manufactur*)
+        OR (""prosthetic arm*"" W/3 fabrication)
+        OR (""prosthetic arm*"" W/3 material*)
+        OR (""prosthetic arm*"" W/3 structure*)
+        OR (""prosthetic limb*"" W/3 design)
+        OR (""prosthetic limb*"" W/3 manufactur*)
+        OR (""prosthetic limb*"" W/3 fabrication)
+        OR (""prosthetic limb*"" W/3 material*)
+        OR (""artificial limb*"" W/3 design)
+        OR (""artificial limb*"" W/3 manufactur*)
+        OR (""artificial limb*"" W/3 fabrication)
+        OR (""artificial limb*"" W/3 material*)
+        OR (""artificial limb*"" W/3 structure*)
+        OR (""artificial limb*"" W/3 mechanism*)
+    )
+    OR
+    (
+        (""exoskeleton*"" W/3 design)
+        OR (""exoskeleton*"" W/3 manufactur*)
+        OR (""exoskeleton*"" W/3 fabrication)
+        OR (""exoskeleton*"" W/3 material*)
+        OR (""exoskeleton*"" W/3 structure*)
+        OR (""exoskeleton*"" W/3 mechanism*)
+        OR (""exoskeleton device*"" W/3 design)
+        OR (""exoskeleton device*"" W/3 manufactur*)
+        OR (""exoskeleton device*"" W/3 fabrication)
+        OR (""wearable robot*"" W/3 design)
+        OR (""wearable robot*"" W/3 manufactur*)
+        OR (""wearable robot*"" W/3 fabrication)
+        OR (""mechanical design"" W/3 exoskeleton*)
+    )
+    OR
+    (
+        ""3d print*"" OR ""3-d print*"" OR ""additive manufacturing""
+        OR fabrication OR manufactur*
+        OR ""injection molding"" OR ""moulding"" OR ""molding""
+        OR ""laser cutting"" OR ""cast molding"" OR ""casting""
+        OR ""material characterization"" OR ""mechanical characterization""
+        OR ""tensile test*"" OR ""fatigue test*""
+        OR ""finite element analysis"" OR ""finite element method""
+        OR ""structural analysis""
+        OR ""topology optimization""
+        OR ""mechanical property"" OR ""mechanical properties""
+        OR ""tpu"" OR ""thermoplastic polyurethane""
+        OR ""pla"" OR ""polylactic acid""
+        OR ""pdms"" OR ""silicone rubber""
+        OR elastomer* OR hydrogel* OR ""shape memory alloy*""
+        OR ""carbon fiber"" OR ""glass fiber""
+        OR ""composite material*"" OR ""smart material*""
+    )
+    OR
+    (
+        fpga OR dsp OR ""digital signal processor*""
+        OR ""embedded system*"" OR ""embedded processor*""
+        OR microcontroller*
+        OR (""circuit"" W/3 design)
+        OR ""circuit design""
+        OR (""electronic module*"" W/5 design)
+        OR (""hardware module*"" W/5 design)
+        OR ""hardware module*""
+        OR pcb OR ""printed circuit board""
+        OR (""electrical"" W/3 design)
+        OR ""electrical design""
+        OR (""modular"" W/3 design)
+        OR ""modular design""
+    )
+    OR
+    (
+        invasive OR intracortical
+        OR ""brain implant*"" OR ""neural implant*""
+        OR ""implanted electrode*"" OR ""implantable electrode*""
+        OR ""implanted sensor*"" OR ""implantable sensor*""
+        OR ""invasive bci"" OR ""invasive brain-computer interface""
+        OR electrocorticography OR ecog
+        OR ""nerve cuff*"" OR ""peripheral nerve interface""
+        OR ""intraneural electrode*"" OR ""microelectrode array*""
+        OR ""deep brain stimulation"" OR ""spinal cord stimulation""
+        OR ""implanted stimulator*"" OR ""implantable stimulator*""
+    )
+    OR
+    (
+        ""neuromorphic processor*"" OR ""neuromorphic chip*""
+        OR ""neuromorphic hardware"" OR ""neuromorphic computing""
+        OR ""low-power computing"" OR ""low power computing""
+        OR ""low-power processor*"" OR ""low power processor*""
+        OR ""energy-efficient computing"" OR ""energy efficient computing""
+        OR ""hardware accelerator*"" OR ""edge accelerator*""
+        OR ""edge processor*""
+        OR (""spiking neural network*"" W/5 hardware)
+        OR (""spiking neural network*"" W/5 chip)
+        OR (""spiking neural network*"" W/5 processor)
+        OR (""spiking neural network*"" W/5 accelerator)
+    )
+)AND PUBYEAR > 2009
+AND PUBYEAR < 2027
+AND LIMIT-TO(LANGUAGE, ""English"")","Area: Engineering, Computer science, neuroscience, and medicine
+publication type: article, conference paper, review paper; English; 2010-2026; No book chapter, book series",288,scopus_export_Jun 17-2026_main,Main search using B1+B2+B3+B4; searched Title/Abstract/Keywords; Exclusion
+17-06-2026,Scopus,Scopus.com / Elsevier Scopus,"TITLE-ABS-KEY(
+(emg OR semg OR electromyograph* OR myoelectric*)
+AND
+(prosthe* OR ""prosthetic hand*"" OR ""prosthetic limb*"" OR ""bionic hand*"")
+AND
+(control OR ""intention recognition"" OR ""motion prediction""
+OR classification OR ""machine learning"" OR ""deep learning""
+OR ""neural network*"" OR ""pattern recognition""))
+AND
+TITLE(exoskeleton* OR prosthe* OR orthos* OR ""wearable robot*"" OR ""robotic glove*"")
+AND NOT TITLE-ABS-KEY(
+ (
+        ""patient training"" OR ""muscle training"" OR ""exercise training""
+        OR ""motor training"" OR ""practice protocol"" OR ""training protocol""
+        OR ""rehabilitation protocol"" OR ""therapy protocol""
+    )
+    OR
+    (
+        (""soft robot*"" W/3 design)
+        OR (""soft robot*"" W/3 manufactur*)
+        OR (""soft robot*"" W/3 fabrication)
+        OR (""soft robot*"" W/3 material*)
+        OR (""soft robot*"" W/3 structure*)
+        OR (""soft robot*"" W/3 actuator*)
+        OR (""soft robotics"" W/3 design)
+        OR (""soft robotics"" W/3 manufactur*)
+        OR (""soft robotics"" W/3 fabrication)
+        OR (""soft robotics"" W/3 material*)
+        OR (""soft actuator*"" W/3 design)
+        OR (""soft actuator*"" W/3 manufactur*)
+        OR (""soft actuator*"" W/3 fabrication)
+        OR (""soft actuator*"" W/3 material*)
+        OR (""pneumatic actuator*"" W/3 design)
+        OR (""pneumatic actuator*"" W/3 manufactur*)
+        OR (""pneumatic actuator*"" W/3 fabrication)
+        OR (""pneumatic actuator*"" W/3 material*)
+        OR (""silicone actuator*"" W/3 design)
+        OR (""silicone actuator*"" W/3 fabrication)
+        OR (""elastomer actuator*"" W/3 design)
+        OR (""elastomer actuator*"" W/3 fabrication)
+    )
+    OR
+    (
+        (prosthe* W/3 design)
+        OR (prosthe* W/3 manufactur*)
+        OR (prosthe* W/3 fabrication)
+        OR (prosthe* W/3 material*)
+        OR (prosthe* W/3 structure*)
+        OR (prosthe* W/3 mechanism*)
+        OR (prosthe* W/3 ""3d print*"")
+        OR (prosthe* W/3 ""3-d print*"")
+        OR (""prosthetic arm*"" W/3 design)
+        OR (""prosthetic arm*"" W/3 manufactur*)
+        OR (""prosthetic arm*"" W/3 fabrication)
+        OR (""prosthetic arm*"" W/3 material*)
+        OR (""prosthetic arm*"" W/3 structure*)
+        OR (""prosthetic limb*"" W/3 design)
+        OR (""prosthetic limb*"" W/3 manufactur*)
+        OR (""prosthetic limb*"" W/3 fabrication)
+        OR (""prosthetic limb*"" W/3 material*)
+        OR (""artificial limb*"" W/3 design)
+        OR (""artificial limb*"" W/3 manufactur*)
+        OR (""artificial limb*"" W/3 fabrication)
+        OR (""artificial limb*"" W/3 material*)
+        OR (""artificial limb*"" W/3 structure*)
+        OR (""artificial limb*"" W/3 mechanism*)
+    )
+    OR
+    (
+        (""exoskeleton*"" W/3 design)
+        OR (""exoskeleton*"" W/3 manufactur*)
+        OR (""exoskeleton*"" W/3 fabrication)
+        OR (""exoskeleton*"" W/3 material*)
+        OR (""exoskeleton*"" W/3 structure*)
+        OR (""exoskeleton*"" W/3 mechanism*)
+        OR (""exoskeleton device*"" W/3 design)
+        OR (""exoskeleton device*"" W/3 manufactur*)
+        OR (""exoskeleton device*"" W/3 fabrication)
+        OR (""wearable robot*"" W/3 design)
+        OR (""wearable robot*"" W/3 manufactur*)
+        OR (""wearable robot*"" W/3 fabrication)
+        OR (""mechanical design"" W/3 exoskeleton*)
+    )
+    OR
+    (
+        ""3d print*"" OR ""3-d print*"" OR ""additive manufacturing""
+        OR fabrication OR manufactur*
+        OR ""injection molding"" OR ""moulding"" OR ""molding""
+        OR ""laser cutting"" OR ""cast molding"" OR ""casting""
+        OR ""material characterization"" OR ""mechanical characterization""
+        OR ""tensile test*"" OR ""fatigue test*""
+        OR ""finite element analysis"" OR ""finite element method""
+        OR ""structural analysis""
+        OR ""topology optimization""
+        OR ""mechanical property"" OR ""mechanical properties""
+        OR ""tpu"" OR ""thermoplastic polyurethane""
+        OR ""pla"" OR ""polylactic acid""
+        OR ""pdms"" OR ""silicone rubber""
+        OR elastomer* OR hydrogel* OR ""shape memory alloy*""
+        OR ""carbon fiber"" OR ""glass fiber""
+        OR ""composite material*"" OR ""smart material*""
+    )
+    OR
+    (
+        fpga OR dsp OR ""digital signal processor*""
+        OR ""embedded system*"" OR ""embedded processor*""
+        OR microcontroller*
+        OR (""circuit"" W/3 design)
+        OR ""circuit design""
+        OR (""electronic module*"" W/5 design)
+        OR (""hardware module*"" W/5 design)
+        OR ""hardware module*""
+        OR pcb OR ""printed circuit board""
+        OR (""electrical"" W/3 design)
+        OR ""electrical design""
+        OR (""modular"" W/3 design)
+        OR ""modular design""
+    )
+    OR
+    (
+        invasive OR intracortical
+        OR ""brain implant*"" OR ""neural implant*""
+        OR ""implanted electrode*"" OR ""implantable electrode*""
+        OR ""implanted sensor*"" OR ""implantable sensor*""
+        OR ""invasive bci"" OR ""invasive brain-computer interface""
+        OR electrocorticography OR ecog
+        OR ""nerve cuff*"" OR ""peripheral nerve interface""
+        OR ""intraneural electrode*"" OR ""microelectrode array*""
+        OR ""deep brain stimulation"" OR ""spinal cord stimulation""
+        OR ""implanted stimulator*"" OR ""implantable stimulator*""
+    )
+    OR
+    (
+        ""neuromorphic processor*"" OR ""neuromorphic chip*""
+        OR ""neuromorphic hardware"" OR ""neuromorphic computing""
+        OR ""low-power computing"" OR ""low power computing""
+        OR ""low-power processor*"" OR ""low power processor*""
+        OR ""energy-efficient computing"" OR ""energy efficient computing""
+        OR ""hardware accelerator*"" OR ""edge accelerator*""
+        OR ""edge processor*""
+        OR (""spiking neural network*"" W/5 hardware)
+        OR (""spiking neural network*"" W/5 chip)
+        OR (""spiking neural network*"" W/5 processor)
+        OR (""spiking neural network*"" W/5 accelerator)
+    )
+)AND PUBYEAR > 2009
+AND PUBYEAR < 2027
+AND LIMIT-TO(LANGUAGE, ""English"")","Area: Engineering, Computer science, neuroscience, and medicine
+publication type: article, conference paper, review paper; English; 2010-2026; No book chapter, book series",1080,scopus_export_Jun 17-2026_S1,Check for leaks: prosthetic hand / prosthetic limb + EMG / myoelectric + AI / control
+17-06-2026,Scopus,Scopus.com / Elsevier Scopus,"TITLE-ABS-KEY(
+    (   ""sensor fusion"" OR ""multimodal fusion"" OR ""multi-modal fusion""
+        OR ""data fusion"" OR ""feature fusion"" OR ""information fusion""
+        OR ""decision fusion"" OR ""attention fusion"" )
+    AND
+    (   exoskeleton* OR prosthe* OR orthos* OR ""wearable robot*""
+        OR ""robotic glove*"" OR ""assistive robot*"" )
+AND (
+emg OR semg OR eeg OR fnirs OR ultrasound OR biosignal* OR ""physiological signal*""
+))
+AND NOT TITLE-ABS-KEY(
+ (
+        ""patient training"" OR ""muscle training"" OR ""exercise training""
+        OR ""motor training"" OR ""practice protocol"" OR ""training protocol""
+        OR ""rehabilitation protocol"" OR ""therapy protocol""
+    )
+    OR
+    (
+        (""soft robot*"" W/3 design)
+        OR (""soft robot*"" W/3 manufactur*)
+        OR (""soft robot*"" W/3 fabrication)
+        OR (""soft robot*"" W/3 material*)
+        OR (""soft robot*"" W/3 structure*)
+        OR (""soft robot*"" W/3 actuator*)
+        OR (""soft robotics"" W/3 design)
+        OR (""soft robotics"" W/3 manufactur*)
+        OR (""soft robotics"" W/3 fabrication)
+        OR (""soft robotics"" W/3 material*)
+        OR (""soft actuator*"" W/3 design)
+        OR (""soft actuator*"" W/3 manufactur*)
+        OR (""soft actuator*"" W/3 fabrication)
+        OR (""soft actuator*"" W/3 material*)
+        OR (""pneumatic actuator*"" W/3 design)
+        OR (""pneumatic actuator*"" W/3 manufactur*)
+        OR (""pneumatic actuator*"" W/3 fabrication)
+        OR (""pneumatic actuator*"" W/3 material*)
+        OR (""silicone actuator*"" W/3 design)
+        OR (""silicone actuator*"" W/3 fabrication)
+        OR (""elastomer actuator*"" W/3 design)
+        OR (""elastomer actuator*"" W/3 fabrication)
+    )
+    OR
+    (
+        (prosthe* W/3 design)
+        OR (prosthe* W/3 manufactur*)
+        OR (prosthe* W/3 fabrication)
+        OR (prosthe* W/3 material*)
+        OR (prosthe* W/3 structure*)
+        OR (prosthe* W/3 mechanism*)
+        OR (prosthe* W/3 ""3d print*"")
+        OR (prosthe* W/3 ""3-d print*"")
+        OR (""prosthetic arm*"" W/3 design)
+        OR (""prosthetic arm*"" W/3 manufactur*)
+        OR (""prosthetic arm*"" W/3 fabrication)
+        OR (""prosthetic arm*"" W/3 material*)
+        OR (""prosthetic arm*"" W/3 structure*)
+        OR (""prosthetic limb*"" W/3 design)
+        OR (""prosthetic limb*"" W/3 manufactur*)
+        OR (""prosthetic limb*"" W/3 fabrication)
+        OR (""prosthetic limb*"" W/3 material*)
+        OR (""artificial limb*"" W/3 design)
+        OR (""artificial limb*"" W/3 manufactur*)
+        OR (""artificial limb*"" W/3 fabrication)
+        OR (""artificial limb*"" W/3 material*)
+        OR (""artificial limb*"" W/3 structure*)
+        OR (""artificial limb*"" W/3 mechanism*)
+    )
+    OR
+    (
+        (""exoskeleton*"" W/3 design)
+        OR (""exoskeleton*"" W/3 manufactur*)
+        OR (""exoskeleton*"" W/3 fabrication)
+        OR (""exoskeleton*"" W/3 material*)
+        OR (""exoskeleton*"" W/3 structure*)
+        OR (""exoskeleton*"" W/3 mechanism*)
+        OR (""exoskeleton device*"" W/3 design)
+        OR (""exoskeleton device*"" W/3 manufactur*)
+        OR (""exoskeleton device*"" W/3 fabrication)
+        OR (""wearable robot*"" W/3 design)
+        OR (""wearable robot*"" W/3 manufactur*)
+        OR (""wearable robot*"" W/3 fabrication)
+        OR (""mechanical design"" W/3 exoskeleton*)
+    )
+    OR
+    (
+        ""3d print*"" OR ""3-d print*"" OR ""additive manufacturing""
+        OR fabrication OR manufactur*
+        OR ""injection molding"" OR ""moulding"" OR ""molding""
+        OR ""laser cutting"" OR ""cast molding"" OR ""casting""
+        OR ""material characterization"" OR ""mechanical characterization""
+        OR ""tensile test*"" OR ""fatigue test*""
+        OR ""finite element analysis"" OR ""finite element method""
+        OR ""structural analysis""
+        OR ""topology optimization""
+        OR ""mechanical property"" OR ""mechanical properties""
+        OR ""tpu"" OR ""thermoplastic polyurethane""
+        OR ""pla"" OR ""polylactic acid""
+        OR ""pdms"" OR ""silicone rubber""
+        OR elastomer* OR hydrogel* OR ""shape memory alloy*""
+        OR ""carbon fiber"" OR ""glass fiber""
+        OR ""composite material*"" OR ""smart material*""
+    )
+    OR
+    (
+        fpga OR dsp OR ""digital signal processor*""
+        OR ""embedded system*"" OR ""embedded processor*""
+        OR microcontroller*
+        OR (""circuit"" W/3 design)
+        OR ""circuit design""
+        OR (""electronic module*"" W/5 design)
+        OR (""hardware module*"" W/5 design)
+        OR ""hardware module*""
+        OR pcb OR ""printed circuit board""
+        OR (""electrical"" W/3 design)
+        OR ""electrical design""
+        OR (""modular"" W/3 design)
+        OR ""modular design""
+    )
+    OR
+    (
+        invasive OR intracortical
+        OR ""brain implant*"" OR ""neural implant*""
+        OR ""implanted electrode*"" OR ""implantable electrode*""
+        OR ""implanted sensor*"" OR ""implantable sensor*""
+        OR ""invasive bci"" OR ""invasive brain-computer interface""
+        OR electrocorticography OR ecog
+        OR ""nerve cuff*"" OR ""peripheral nerve interface""
+        OR ""intraneural electrode*"" OR ""microelectrode array*""
+        OR ""deep brain stimulation"" OR ""spinal cord stimulation""
+        OR ""implanted stimulator*"" OR ""implantable stimulator*""
+    )
+    OR
+    (
+        ""neuromorphic processor*"" OR ""neuromorphic chip*""
+        OR ""neuromorphic hardware"" OR ""neuromorphic computing""
+        OR ""low-power computing"" OR ""low power computing""
+        OR ""low-power processor*"" OR ""low power processor*""
+        OR ""energy-efficient computing"" OR ""energy efficient computing""
+        OR ""hardware accelerator*"" OR ""edge accelerator*""
+        OR ""edge processor*""
+        OR (""spiking neural network*"" W/5 hardware)
+        OR (""spiking neural network*"" W/5 chip)
+        OR (""spiking neural network*"" W/5 processor)
+        OR (""spiking neural network*"" W/5 accelerator)
+    )
+)AND PUBYEAR > 2009
+AND PUBYEAR < 2027
+AND LIMIT-TO(LANGUAGE, ""English"")","Area: Engineering, Computer science, neuroscience, and medicine
+publication type: article, conference paper, review paper; English; 2010-2026; No book chapter, book series",172,scopus_export_Jun 17-2026_S2,Check for leaks: multimodal fusion + wearable robot
+17-06-2026,Scopus,Scopus.com / Elsevier Scopus,"TITLE-ABS-KEY(
+    (
+        emg OR semg OR eeg OR fnirs OR ultrasound OR sonomyograph* OR mmg
+    )
+    AND
+    (
+        exoskeleton* OR orthos* OR ""wearable robot*"" OR ""robotic exoskeleton*""
+    )
+    AND
+    (
+        control OR assistance OR prediction OR estimation
+        OR ""joint angle*"" OR torque OR ""motion intention""
+        OR ""gait phase"" OR ""locomotion mode""
+)
+)
+AND TITLE(
+exoskeleton* OR orthos* OR ""wearable robot*""
+)
+AND NOT TITLE-ABS-KEY(
+ (
+        ""patient training"" OR ""muscle training"" OR ""exercise training""
+        OR ""motor training"" OR ""practice protocol"" OR ""training protocol""
+        OR ""rehabilitation protocol"" OR ""therapy protocol""
+    )
+    OR
+    (
+        (""soft robot*"" W/3 design)
+        OR (""soft robot*"" W/3 manufactur*)
+        OR (""soft robot*"" W/3 fabrication)
+        OR (""soft robot*"" W/3 material*)
+        OR (""soft robot*"" W/3 structure*)
+        OR (""soft robot*"" W/3 actuator*)
+        OR (""soft robotics"" W/3 design)
+        OR (""soft robotics"" W/3 manufactur*)
+        OR (""soft robotics"" W/3 fabrication)
+        OR (""soft robotics"" W/3 material*)
+        OR (""soft actuator*"" W/3 design)
+        OR (""soft actuator*"" W/3 manufactur*)
+        OR (""soft actuator*"" W/3 fabrication)
+        OR (""soft actuator*"" W/3 material*)
+        OR (""pneumatic actuator*"" W/3 design)
+        OR (""pneumatic actuator*"" W/3 manufactur*)
+        OR (""pneumatic actuator*"" W/3 fabrication)
+        OR (""pneumatic actuator*"" W/3 material*)
+        OR (""silicone actuator*"" W/3 design)
+        OR (""silicone actuator*"" W/3 fabrication)
+        OR (""elastomer actuator*"" W/3 design)
+        OR (""elastomer actuator*"" W/3 fabrication)
+    )
+    OR
+    (
+        (prosthe* W/3 design)
+        OR (prosthe* W/3 manufactur*)
+        OR (prosthe* W/3 fabrication)
+        OR (prosthe* W/3 material*)
+        OR (prosthe* W/3 structure*)
+        OR (prosthe* W/3 mechanism*)
+        OR (prosthe* W/3 ""3d print*"")
+        OR (prosthe* W/3 ""3-d print*"")
+        OR (""prosthetic arm*"" W/3 design)
+        OR (""prosthetic arm*"" W/3 manufactur*)
+        OR (""prosthetic arm*"" W/3 fabrication)
+        OR (""prosthetic arm*"" W/3 material*)
+        OR (""prosthetic arm*"" W/3 structure*)
+        OR (""prosthetic limb*"" W/3 design)
+        OR (""prosthetic limb*"" W/3 manufactur*)
+        OR (""prosthetic limb*"" W/3 fabrication)
+        OR (""prosthetic limb*"" W/3 material*)
+        OR (""artificial limb*"" W/3 design)
+        OR (""artificial limb*"" W/3 manufactur*)
+        OR (""artificial limb*"" W/3 fabrication)
+        OR (""artificial limb*"" W/3 material*)
+        OR (""artificial limb*"" W/3 structure*)
+        OR (""artificial limb*"" W/3 mechanism*)
+    )
+    OR
+    (
+        (""exoskeleton*"" W/3 design)
+        OR (""exoskeleton*"" W/3 manufactur*)
+        OR (""exoskeleton*"" W/3 fabrication)
+        OR (""exoskeleton*"" W/3 material*)
+        OR (""exoskeleton*"" W/3 structure*)
+        OR (""exoskeleton*"" W/3 mechanism*)
+        OR (""exoskeleton device*"" W/3 design)
+        OR (""exoskeleton device*"" W/3 manufactur*)
+        OR (""exoskeleton device*"" W/3 fabrication)
+        OR (""wearable robot*"" W/3 design)
+        OR (""wearable robot*"" W/3 manufactur*)
+        OR (""wearable robot*"" W/3 fabrication)
+        OR (""mechanical design"" W/3 exoskeleton*)
+    )
+    OR
+    (
+        ""3d print*"" OR ""3-d print*"" OR ""additive manufacturing""
+        OR fabrication OR manufactur*
+        OR ""injection molding"" OR ""moulding"" OR ""molding""
+        OR ""laser cutting"" OR ""cast molding"" OR ""casting""
+        OR ""material characterization"" OR ""mechanical characterization""
+        OR ""tensile test*"" OR ""fatigue test*""
+        OR ""finite element analysis"" OR ""finite element method""
+        OR ""structural analysis""
+        OR ""topology optimization""
+        OR ""mechanical property"" OR ""mechanical properties""
+        OR ""tpu"" OR ""thermoplastic polyurethane""
+        OR ""pla"" OR ""polylactic acid""
+        OR ""pdms"" OR ""silicone rubber""
+        OR elastomer* OR hydrogel* OR ""shape memory alloy*""
+        OR ""carbon fiber"" OR ""glass fiber""
+        OR ""composite material*"" OR ""smart material*""
+    )
+    OR
+    (
+        fpga OR dsp OR ""digital signal processor*""
+        OR ""embedded system*"" OR ""embedded processor*""
+        OR microcontroller*
+        OR (""circuit"" W/3 design)
+        OR ""circuit design""
+        OR (""electronic module*"" W/5 design)
+        OR (""hardware module*"" W/5 design)
+        OR ""hardware module*""
+        OR pcb OR ""printed circuit board""
+        OR (""electrical"" W/3 design)
+        OR ""electrical design""
+        OR (""modular"" W/3 design)
+        OR ""modular design""
+    )
+    OR
+    (
+        invasive OR intracortical
+        OR ""brain implant*"" OR ""neural implant*""
+        OR ""implanted electrode*"" OR ""implantable electrode*""
+        OR ""implanted sensor*"" OR ""implantable sensor*""
+        OR ""invasive bci"" OR ""invasive brain-computer interface""
+        OR electrocorticography OR ecog
+        OR ""nerve cuff*"" OR ""peripheral nerve interface""
+        OR ""intraneural electrode*"" OR ""microelectrode array*""
+        OR ""deep brain stimulation"" OR ""spinal cord stimulation""
+        OR ""implanted stimulator*"" OR ""implantable stimulator*""
+    )
+    OR
+    (
+        ""neuromorphic processor*"" OR ""neuromorphic chip*""
+        OR ""neuromorphic hardware"" OR ""neuromorphic computing""
+        OR ""low-power computing"" OR ""low power computing""
+        OR ""low-power processor*"" OR ""low power processor*""
+        OR ""energy-efficient computing"" OR ""energy efficient computing""
+        OR ""hardware accelerator*"" OR ""edge accelerator*""
+        OR ""edge processor*""
+        OR (""spiking neural network*"" W/5 hardware)
+        OR (""spiking neural network*"" W/5 chip)
+        OR (""spiking neural network*"" W/5 processor)
+        OR (""spiking neural network*"" W/5 accelerator)
+    )
+)AND PUBYEAR > 2009
+AND PUBYEAR < 2027
+AND LIMIT-TO(LANGUAGE, ""English"")","Area: Engineering, Computer science, neuroscience, and medicine
+publication type: article, conference paper, review paper; English; 2010-2026; No book chapter, book series",754,scopus_export_Jun 17-2026_S3,"Check for leaks: any physiological signals (ultrasound, semg, eeg) + exoskeleton / orthosis"
+17-06-2026,IEEE Xplore,https://ieeexplore.ieee.org/search/advanced,"(""emg"" OR ""semg"" OR ""myoelectric"")
+AND
+(""exoskeleton"" OR ""orthosis"" OR ""robotic glove"")
+AND
+(""machine learning"" OR ""deep learning"" OR ""neural network"" OR ""intention recognition"" OR ""motion prediction"")","conference, journal; 2010-2026; ",444,IEEE_Xplore_export_Jun 17-2026_Q1, sEMG / myoelectric + exoskeleton / orthosis
+17-06-2026,IEEE Xplore,https://ieeexplore.ieee.org/search/advanced,"(""emg"" OR ""semg"" OR ""myoelectric"")
+AND
+(""prosthesis"" OR ""prosthetic hand"" OR ""artificial limb"")
+AND
+(""control"" OR ""pattern recognition"" OR ""machine learning"" OR ""deep learning"" OR ""neural network"")","conference, journal; 2010-2026; ",1879,IEEE_Xplore_export_Jun 17-2026_Q21-Q23,sEMG / myoelectric + prosthesis / artificial limb
+17-06-2026,IEEE Xplore,https://ieeexplore.ieee.org/search/advanced,"(""eeg"" OR ""fnirs"" OR ""nirs"" OR ""brain-computer interface"")
+AND
+(""exoskeleton"" OR ""wearable robot"" OR ""orthosis"")
+AND
+(""intention recognition"" OR ""shared control"" OR ""adaptive assistance"" OR ""closed-loop control"")","conference, journal; 2010-2026; ",23,IEEE_Xplore_export_Jun 17-2026_Q3, EEG / fNIRS + exoskeleton / wearable robot
+17-06-2026,IEEE Xplore,https://ieeexplore.ieee.org/search/advanced,"(""ultrasound"" OR ""sonomyography"" OR ""mechanomyography"" OR ""mmg"")
+AND
+(""prosthesis"" OR ""exoskeleton"" OR ""wearable robot"")
+AND
+(""control"" OR ""prediction"" OR ""estimation"" OR ""machine learning"")","conference, journal; 2010-2026; ",122,IEEE_Xplore_export_Jun 17-2026_Q4,ultrasound / MMG + prosthesis / exoskeleton
+17-06-2026,IEEE Xplore,https://ieeexplore.ieee.org/search/advanced,"(""sensor fusion"" OR ""multimodal fusion"" OR ""data fusion"" OR ""feature fusion"")
+AND
+(""exoskeleton"" OR ""prosthesis"" OR ""wearable robot"" OR ""robotic glove"")
+AND
+(""control"" OR ""intention recognition"" OR ""motion prediction"" OR ""adaptive assistance"")","conference, journal; 2010-2026; ",139,IEEE_Xplore_export_Jun 17-2026_Q5,multimodal fusion + wearable robotics
+17-06-2026,IEEE Xplore,https://ieeexplore.ieee.org/search/advanced,"(""assist-as-needed"" OR ""shared control"" OR ""adaptive assistance"" OR ""human-robot interaction"")
+AND
+(""exoskeleton"" OR ""orthosis"" OR ""wearable robot"" OR ""robotic glove"")
+AND
+(""emg"" OR ""eeg"" OR ""sensor fusion"" OR ""machine learning"")","conference, journal; 2010-2026; ",147,IEEE_Xplore_export_Jun 17-2026_Q6,natural cooperation / assist-as-needed
+17-06-2026,PubMed,https://pubmed.ncbi.nlm.nih.gov/advanced/,"( ( semg[Title/Abstract] OR emg[Title/Abstract] OR electromyograph*[Title/Abstract] OR myoelectric*[Title/Abstract] OR eeg[Title/Abstract] OR electroencephalograph*[Title/Abstract] OR eog[Title/Abstract] OR fnirs[Title/Abstract] OR nirs[Title/Abstract] OR ultrasound[Title/Abstract] OR sonomyograph*[Title/Abstract] OR mechanomyograph*[Title/Abstract] OR mmg[Title/Abstract] OR biosignal*[Title/Abstract] OR ""physiological signal*""[Title/Abstract] OR ""biological signal*""[Title/Abstract] OR ""skin conductance""[Title/Abstract] OR ""Electromyography""[MeSH Terms] OR ""Electroencephalography""[MeSH Terms] OR ""Ultrasonography""[MeSH Terms] OR ""Galvanic Skin Response""[MeSH Terms] ) AND ( ""machine learning""[Title/Abstract] OR ""deep learning""[Title/Abstract] OR ""artificial intelligence""[Title/Abstract] OR ""neural network*""[Title/Abstract] OR cnn[Title/Abstract] OR lstm[Title/Abstract] OR gru[Title/Abstract] OR transformer*[Title/Abstract] OR ""sensor fusion""[Title/Abstract] OR ""multimodal fusion""[Title/Abstract] OR ""multi-modal fusion""[Title/Abstract] OR ""data fusion""[Title/Abstract] OR ""feature fusion""[Title/Abstract] OR ""intention recognition""[Title/Abstract] OR ""motion prediction""[Title/Abstract] OR ""motion estimation""[Title/Abstract] OR ""Artificial Intelligence""[MeSH Terms] OR ""Machine Learning""[MeSH Terms] OR ""Deep Learning""[MeSH Terms] ) AND ( exoskeleton*[Title/Abstract] OR prosthe*[Title/Abstract] OR orthos*[Title/Abstract] OR ""wearable robot*""[Title/Abstract] OR ""assistive robot*""[Title/Abstract] OR ""rehabilitation robot*""[Title/Abstract] OR ""robotic glove*""[Title/Abstract] OR ""artificial limb*""[Title/Abstract] OR ""Exoskeleton Device""[MeSH Terms] OR ""Artificial Limbs""[MeSH Terms] OR ""Robotics""[MeSH Terms] OR ""Self-Help Devices""[MeSH Terms] ) AND ( control[Title/Abstract] OR ""shared control""[Title/Abstract] OR ""assist-as-needed""[Title/Abstract] OR ""adaptive assistance""[Title/Abstract] OR ""intention-aware""[Title/Abstract] OR ""user-adaptive""[Title/Abstract] OR ""natural control""[Title/Abstract] OR ""volitional control""[Title/Abstract] OR ""closed-loop control""[Title/Abstract] OR ""human-robot interaction""[Title/Abstract] OR ""human robot interaction""[Title/Abstract] OR ""human-robot cooperation""[Title/Abstract] OR ""motion intention""[Title/Abstract] OR ""motor intention""[Title/Abstract] ) ) NOT ( ""patient training""[Title/Abstract] OR ""muscle training""[Title/Abstract] OR ""exercise training""[Title/Abstract] OR ""training protocol""[Title/Abstract] OR ""rehabilitation protocol""[Title/Abstract] OR ""therapy protocol""[Title/Abstract] OR ""3d print*""[Title/Abstract] OR ""3-d print*""[Title/Abstract] OR ""additive manufacturing""[Title/Abstract] OR fabrication[Title/Abstract] OR manufactur*[Title/Abstract] OR ""material characterization""[Title/Abstract] OR ""mechanical characterization""[Title/Abstract] OR ""finite element analysis""[Title/Abstract] OR ""finite element method""[Title/Abstract] OR ""structural analysis""[Title/Abstract] OR ""topology optimization""[Title/Abstract] OR tpu[Title/Abstract] OR pla[Title/Abstract] OR pdms[Title/Abstract] OR ""thermoplastic polyurethane""[Title/Abstract] OR ""polylactic acid""[Title/Abstract] OR fpga[Title/Abstract] OR dsp[Title/Abstract] OR ""embedded system*""[Title/Abstract] OR microcontroller*[Title/Abstract] OR invasive[Title/Abstract] OR intracortical[Title/Abstract] OR ""brain implant*""[Title/Abstract] OR ""neural implant*""[Title/Abstract] OR ""implanted electrode*""[Title/Abstract] OR ""implantable electrode*""[Title/Abstract] OR ""invasive bci""[Title/Abstract] OR electrocorticography[Title/Abstract] OR ecog[Title/Abstract] OR ""nerve cuff*""[Title/Abstract] OR ""intraneural electrode*""[Title/Abstract] OR ""microelectrode array*""[Title/Abstract] OR ""deep brain stimulation""[Title/Abstract] OR ""spinal cord stimulation""[Title/Abstract] OR ""neuromorphic processor*""[Title/Abstract] OR ""neuromorphic chip*""[Title/Abstract] OR ""neuromorphic hardware""[Title/Abstract] OR ""low-power computing""[Title/Abstract] OR ""hardware accelerator*""[Title/Abstract] ) AND ( 2010:2026[pdat] ) AND ( english[Language] )","conference, journal; 2010-2026; avaliabillity full text; english; humans; ",443,PubMed_export_Jun 17-2026_main,Main search using B1+B2+B3+B4; searched Title/Abstract/Keywords; Exclusion
+17-06-2026,PubMed,https://pubmed.ncbi.nlm.nih.gov/advanced/,"(
+    (emg[Title/Abstract] OR semg[Title/Abstract] OR myoelectric*[Title/Abstract] OR ""Electromyography""[MeSH Terms])
+    AND
+    (exoskeleton*[Title/Abstract] OR orthos*[Title/Abstract] OR ""robotic glove*""[Title/Abstract] OR ""Exoskeleton Device""[MeSH Terms])
+    AND
+    (control[Title/Abstract] OR assistance[Title/Abstract] OR ""intention recognition""[Title/Abstract] OR ""motion prediction""[Title/Abstract] OR ""machine learning""[Title/Abstract])
+)
+AND 2010:2026[pdat]
+AND english[Language]","conference, journal; 2010-2026; avaliabillity full text; english; humans; ",267,PubMed_export_Jun 17-2026_S1,PubMed-S1: EMG + exoskeleton / orthosis
+17-06-2026,PubMed,https://pubmed.ncbi.nlm.nih.gov/advanced/,"(
+    (emg[Title/Abstract] OR semg[Title/Abstract] OR myoelectric*[Title/Abstract] OR ""Electromyography""[MeSH Terms])
+    AND
+    (prosthe*[Title/Abstract] OR ""artificial limb*""[Title/Abstract] OR ""Artificial Limbs""[MeSH Terms])
+    AND
+    (control[Title/Abstract] OR ""pattern recognition""[Title/Abstract] OR ""machine learning""[Title/Abstract] OR ""deep learning""[Title/Abstract] OR ""neural network*""[Title/Abstract])
+)
+AND 2010:2026[pdat]
+AND english[Language]","conference, journal; 2010-2026; avaliabillity full text; english; humans; ",477,PubMed_export_Jun 17-2026_S2,PubMed-S2: EMG + prosthesis / artificial limb
+17-06-2026,PubMed,https://pubmed.ncbi.nlm.nih.gov/advanced/,"(
+    (eeg[Title/Abstract] OR electroencephalograph*[Title/Abstract] OR fnirs[Title/Abstract] OR nirs[Title/Abstract] OR ""brain-computer interface""[Title/Abstract] OR ""Electroencephalography""[MeSH Terms])
+    AND
+    (exoskeleton*[Title/Abstract] OR orthos*[Title/Abstract] OR ""wearable robot*""[Title/Abstract] OR ""Exoskeleton Device""[MeSH Terms])
+    AND
+    (control[Title/Abstract] OR ""intention recognition""[Title/Abstract] OR ""shared control""[Title/Abstract] OR ""closed-loop control""[Title/Abstract])
+)
+AND 2010:2026[pdat]
+AND english[Language]","conference, journal; 2010-2026; avaliabillity full text; english; humans; ",71,PubMed_export_Jun 17-2026_S3,PubMed-S3: EEG / fNIRS + exoskeleton
+17-06-2026,PubMed,https://pubmed.ncbi.nlm.nih.gov/advanced/,"(
+    (ultrasound[Title/Abstract] OR sonomyograph*[Title/Abstract] OR mechanomyograph*[Title/Abstract] OR mmg[Title/Abstract] OR ""Ultrasonography""[MeSH Terms])
+    AND
+    (prosthe*[Title/Abstract] OR exoskeleton*[Title/Abstract] OR orthos*[Title/Abstract] OR ""wearable robot*""[Title/Abstract] OR ""artificial limb*""[Title/Abstract])
+    AND
+    (control[Title/Abstract] OR prediction[Title/Abstract] OR estimation[Title/Abstract] OR ""machine learning""[Title/Abstract] OR ""deep learning""[Title/Abstract])
+)
+AND 2010:2026[pdat]
+AND english[Language]","conference, journal; 2010-2026; avaliabillity full text; english; humans; ",128,PubMed_export_Jun 17-2026_S4,PubMed-S4: ultrasound / MMG + wearable robotics

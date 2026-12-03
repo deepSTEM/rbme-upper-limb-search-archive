@@ -1,2 +1,44 @@
-# rbme-upper-limb-search-archive
-Search strategies, screening decisions, and the 88 included reports in the review of multimodal upper-limb sensing and prosthesis-related control.
+# Search and selection archive for the RBME upper-limb review
+
+This archive accompanies *Multi-modal Sensing and Learning for Upper-Limb Robotic Prostheses: A Systematic Review of Fusion Strategies and Real-World Adaptation*. The review asks when an additional source of information improves upper-limb decoding or prosthesis-related function. The three databases were searched on **17 June 2026**. The final synthesis contains **88 reports**.
+
+## Find a query, decision, or report
+
+| Question | File |
+| --- | --- |
+| What did each database search use, and how many results did it return? | [Readable database-specific queries](search/queries.md) and [original search log](search/search-log.csv) |
+| Which exports were imported? | [Export filenames, row counts, and SHA-256 checksums](search/export-manifest.csv) |
+| Which rows were merged or removed? | [All 8,852 imports and their representative record IDs](deduplication/import-map.csv) and [11 author adjudications](deduplication/adjudications.csv) |
+| What happened to each screened record? | [4,852 screening decisions](screening/records.csv) |
+| Which full texts were sought? Why were reports left out? | [392 database reports and three author-identified reports](screening/full-text.csv) |
+| Which 2023 reports were restored? | [17 restored reports and their final outcomes](screening/restored-2023.csv) |
+| Which reports were included? | [88 included reports, with DOI, anatomical group, and common-window membership](reports/included.csv) |
+| How can the totals be checked? | [Flow counts](screening/flow.csv) and [a verification script using standard Python](verify.py) |
+
+A database record keeps its `R` identifier across the import map, screening ledger and full-text table. A report that entered the 133-report working inventory also has a numeric inventory ID. The three reports from the authors’ previous research have IDs 134–136. The included-report table links the two identifiers. Bibliographic titles are retained as recorded.
+
+## Search and removal of duplicates
+
+The search log records four Scopus streams, five PubMed streams and six IEEE Xplore streams. The sum of their recorded hit counts is 6,434, with overlap between streams. The 17 CSV exports contain 6,535 rows. IEEE Xplore stream Q2 was exported in three parts with 101 overlapping rows. Four additional Scopus BibTeX exports contributed 2,317 rows, bringing the number of imported rows to 8,852.
+
+The archived procedure grouped exact normalized DOI or PMID matches and compared normalized titles in year and title blocks. Title similarity of at least 97 on a 100-point scale qualified for an automatic merge. The procedure flagged scores from 92 through 96 for manual review. The preferred record was selected by metadata completeness, with further tie-breaks for available fields and database priority. The final import map preserves the actual decisions, including the 11 author-adjudicated groups. Ten were already merged in the archived mapping. The additional merge was R002275 into R002273. These adjudications include conflicting DOI metadata. Independent report identity has not been verified for all such groups.
+
+After reconciliation, 3,998 imported rows were classified as duplicates. Two additional non-research records, R000444 (front cover) and R000960 (table of contents), were removed. This left 4,852 records for screening. The main Scopus stream has 288 CSV rows and 314 BibTeX rows. The archive does not establish whether the two exports used identical settings. Both file counts and their checksums are retained.
+
+## Screening and full-text selection
+
+The first author screened titles and abstracts. The first and second authors jointly assessed eligibility at full text, and the last author adjudicated disagreements. Automated and AI-assisted tools supported record management and preliminary labeling. All exclusions received human review. Research prototypes using eligible non-invasive modalities were allowed. The authors rechecked all 61 historical entries in the combined sensor category after removing a commercial-availability restriction. None entered the synthesis. They represent 60 unique records after reconciliation. Revised reasons for individual entries in this category were not recorded. All 150 records initially flagged for body-region confirmation were reviewed and excluded.
+
+Of 1,617 records dated 2023–2026, 912 concerned upper-limb applications. Removing 189 explicit exoskeleton applications and 188 further out-of-scope records left 535. The 2024–2026 branch yielded 371 original reports sought, nine unavailable and 362 assessed. Of these, 167 were initially identified as multisource candidates. During screening, the authors revised the windows to retain arm/mixed work from 2023–2026 and hand-only work from 2025–2026. They removed 51 hand-only reports from 2024 and restored 17 from the previously screened 2023 pool of 144. This produced a working inventory of 133. Final reassessment excluded 39 reports on scope and seven for insufficient information about the additional source, leaving 87 database-derived reports.
+
+The full-text flow combines 371 reports sought in the 2024–2026 branch with 21 from the 2023 branch. The latter comprise the 17 restored reports and four further full texts excluded during the 2023 check. Across both branches, 392 reports were sought, nine were unavailable, 383 were assessed and 296 were excluded. The 296 comprise 174 single-modality reports, 14 validation-only reports, 15 with insufficient information, 54 outside the final windows and 39 other scope exclusions. The 15 comprise eight early classifications and the seven exclusions from the working inventory. Thirteen of the 17 restored reports were ultimately included.
+
+Three reports identified from the authors’ previous research were assessed using the same criteria. The gaze–muscle fusion study was included. The two activation–deformation studies provided mechanistic context and were excluded from the primary synthesis. Identification dates for these three reports were not recorded. The revision involved no additional database search.
+
+## Interpretation
+
+The final 88 reports comprise 31 arm, 45 hand/wrist, eight mixed and four contextual reports. Restricting this corpus to 2025–2026 retains 66 reports (17 arm, 45 hand/wrist, two mixed, two contextual). This comparison describes the included reports over the same period. The retrospective window change may affect observed modality, task and deployment distributions. The original PubMed human and full-text-availability filters may have missed engineering or incompletely indexed studies. The sensitivity analysis cannot estimate the number missed.
+
+The release contains the recorded query strings, export checksums, bibliographic identifiers and selection decisions. Publisher full texts and bulk abstracts are held outside the public archive. Check the original database log when interpreting interface filters or historical query syntax. The exact historical fuzzy-matching software version is unavailable.
+
+The flow uses the [PRISMA 2020 flow-diagram guidance](https://www.prisma-statement.org/prisma-2020-flow-diagram). To reproduce the ledger counts locally, download this repository and run `python verify.py`.

@@ -1,0 +1,89 @@
+inventory_id,database_record_id,source,title,year,doi,anatomical_group,in_2025_2026_subset
+1,R000271,database,Bidirectional Mamba-Based Continuous Prediction of Human Motion Intention Using Multisource Information Fusion,2026,10.1109/TASE.2025.3637151,Arm,true
+2,R001844,database,Enhancing and Optimizing User-Machine Closed-Loop Co-Adaptation in Dynamic Myoelectric Interface,2025,10.1109/TNSRE.2025.3558687,Hand/wrist,true
+3,R003245,database,Utilizing Data Quality Indices for Strategic Sensor Channel Selection to Enhance Performance of Hand Gesture Recognition Systems,2026,10.3390/s26041213,Hand/wrist,true
+4,R001952,database,Enhancing and Shaping Closed-Loop Co-Adaptive Myoelectric Interfaces With Scenario-Guided Adaptive Incremental Learning,2025,10.1109/JBHI.2025.3567713,Hand/wrist,true
+5,R002693,database,Fine-Grained Gesture Recognition via Narrow-Kernel CNN and Attention-based SEMG-ACC Fusion,2026,10.1109/ICASSP55912.2026.11460574,Hand/wrist,true
+7,R000305,database,Physics-Informed Deep Transfer Learning for sEMG-Based Multiple Joint Angle and Torque Estimation,2025,10.1109/TIM.2025.3572159,Hand/wrist,true
+8,R002254,database,Towards Neurorobotic Interface for Finger Joint Angle Estimation: A Multi-Stage CNN-LSTM Network with Transfer Learning,2025,10.1109/ICRA55743.2025.11127944,Hand/wrist,true
+11,R000417,database,Personalized Assistance in Robotic Rehabilitation: Real-Time Adaptation via Energy-Based Performance Monitoring,2025,10.1109/TASE.2025.3552446,Arm,true
+13,R001825,database,LimbMATE: A Versatile Platform for Closed-Loop Research in Prosthetics,2025,10.1109/TNSRE.2025.3573917,Hand/wrist,true
+14,R002017,database,Discrete-Target Prosthesis Control Using Uncertainty-Aware Classification for Smooth and Efficient Gross Arm Movement,2024,10.1109/TNSRE.2024.3450973,Arm,false
+15,R002088,database,Bioinspired Head-to-Shoulder Reference Frame Transformation for Movement-Based Arm Prosthesis Control,2024,10.1109/LRA.2024.3433751,Arm,false
+16,R001813,database,Dual Stream Attention Convolutional Neural Network for Motion Recognition using EMG-Accelerometer Fusion Signals,2025,10.1109/ICMA65362.2025.11120737,Mixed arm-hand,true
+17,R001912,database,Fast-Calibration-Based Control for an Upper-Limb Prosthesis,2025,10.1109/ACCESS.2025.3634486,Hand/wrist,true
+18,R001934,database,Multimodal Shared Control of a Fully Wearable Prosthetic Hand/Wrist System,2025,10.1109/TASE.2025.3615137,Hand/wrist,true
+23,R002105,database,A Powered Prosthetic Hand With Vision System for Enhancing the Anthropopathic Grasp,2025,10.1109/TNSRE.2025.3567392,Hand/wrist,true
+25,R002153,database,Online Hand Movement Recognition System with EEG-EMG Fusion Using One-Dimensional Convolutional Neural Network,2024,10.1109/IROS58592.2024.10801364,Mixed arm-hand,false
+26,R004608,database,NeuroFusion-Trans: A Novel Transformer-Based EEG-EMG Fusion Model for Assistive Robotics,2025,10.1109/ACCESS.2025.3577996,Hand/wrist,true
+27,R007333,database,Multimodal Hand Gesture Recognition with Cross-Validated Machine Learning Models,2026,10.1109/IATMSI68868.2026.11465540,Hand/wrist,true
+28,R003839,database,A database of multimodal myography and hand kinematics during realistic daily life activities,2025,10.1038/s41597-025-05852-6,Hand/wrist,true
+29,R000316,database,Real-Time Estimation of Shoulder Motion Intention with a Neuromusculoskeletal Model and a Neural Network*,2025,10.1109/SII59315.2025.10870911,Arm,true
+31,R007199,database,Hybrid Deep Learning Method for Continuous 2-DoF Hand Motion Prediction Using Electromyography and Ultrasound,2025,10.1109/SoutheastCon56624.2025.10971725,Hand/wrist,true
+32,R007332,database,Upper Limb Modeling for Delay-Compensated Motion Prediction using Dilated Convolution Based on sEMG and IMU Sensor Fusion,2025,10.1007/s10846-025-02319-z,Arm,true
+33,R000341,database,Estimation of Upper Limb Dynamic Interaction Force Based on Multimodal Information,2025,10.1109/EMBC58623.2025.11252887,Arm,true
+34,R000343,database,Machine Learning-Based Gesture Classification Using Hybrid EMG and MMG Signals for Upper Limb Prostheses,2025,10.1109/ICCR67387.2025.11291739,Hand/wrist,true
+35,R001743,database,Synergy-Based Machine Learning for Simultaneous Proportional Control of Prosthetic Hands: Dataset Design and Validation,2025,10.1109/ICEENG64546.2025.11031258,Hand/wrist,true
+36,R001775,database,Surface EMG Signal Processing for Low-Cost Prosthetic Hand Control,2026,10.1109/CCIC68129.2026.11485890,Hand/wrist,true
+39,R002028,database,A Novel Bidirectional Controlled Prosthetic Hand With Rigid-Flexible Coupled Structure and Skin Stretch Feedback,2025,10.1109/TFUZZ.2024.3438805,Hand/wrist,true
+42,R002360,database,Learning and Online Replication of Grasp Forces from Electromyography Signals for Prosthetic Finger Control,2025,10.1109/ICRA55743.2025.11128022,Hand/wrist,true
+46,R003067,database,Shared human-machine control of an intelligent bionic hand improves grasping and decreases cognitive burden for transradial amputees,2025,10.1038/s41467-025-65965-9,Hand/wrist,true
+47,R003215,database,Preliminary Analysis and Proof-of-Concept Validation of a Neuronally Controlled Visual Assistive Device Integrating Computer Vision with EEG-Based Binary Control,2025,10.3390/s25165187,Contextual assistive system,true
+49,R003971,database,Simplifying Prediction of Intended Grasp Type: Accelerometry Performs Comparably to Combined EMG-Accelerometry in Individuals With and Without Amputation,2025,10.3390/s25226984,Hand/wrist,true
+51,R005978,database,Development of six-degree-of-freedom prosthetic hand with integrated voice and electromyography control using machine learning,2025,10.1016/j.engappai.2024.109949,Hand/wrist,true
+54,R002353,database,Gripping posture estimation method using range-and-infrared images and electromyography for control of multi-degree-of-freedom prosthetic hands,2025,10.1109/RO-MAN63969.2025.11217784,Hand/wrist,true
+55,R006336,database,Myoelectric and Inertial Data Fusion Through a Novel Attention-Based Spatiotemporal Feature Extraction for Transhumeral Prosthetic Control: An Offline Analysis,2025,10.3390/s25185920,Arm,true
+56,R001839,database,TinySenseNet: A Lightweight sEMG-IMU Fusion Network Using TinyML for Mechanical Arm Control in Low-Resource Settings,2025,10.1109/COMPAS67506.2025.11381831,Mixed arm-hand,true
+57,R002186,database,Cross-Force Generalization in Myoelectric Gesture Recognition: A Comparative Study of Data Augmentation and Generalized Models,2026,10.1109/TIM.2026.3699637,Hand/wrist,true
+58,R002392,database,Lightweight Vision Language Model-Guided Gesture Recognition Based on Electromyography,2025,10.1109/JSEN.2025.3565766,Hand/wrist,true
+59,R003018,database,Human-in-the-Loop Myoelectric Pattern Recognition Control of an Arm-Support Robot to Improve Reaching in Stroke Survivors,2025,10.1109/TNSRE.2025.3549376,Arm,true
+60,R004577,database,Stiffness control of a 10-DOF robotic hand using gesture recognition via deep learning from EMG and IMU signal processing,2026,10.1007/s41315-026-00526-x,Hand/wrist,true
+61,R004722,database,Neuro-Fuzzy Musculoskeletal Model-Driven Assist-as-Needed Control via Impedance Regulation for Rehabilitation Robots,2025,10.1109/TFUZZ.2025.3611266,Arm,true
+64,R006236,database,Inferring Fine Finger Motions for Prosthetic Control: An Ultrasound-Based Approach to Real-Time Estimation of Finger Kinematics,2025,10.1115/1.4068887,Hand/wrist,true
+65,R002080,database,A Multimodal Hand Movement Recognition Framework Based on S-Transform and ISDNet,2025,10.1109/JSEN.2025.3542902,Hand/wrist,true
+66,R002958,database,Home Robot Interaction Based on EEG Motor Imagery and Visual Perception Fusion,2025,10.3390/s25175568,Contextual assistive system,true
+68,R004651,database,A Multimodal Framework for Estimating 6-D Force During Dynamic Human-Robot Interaction Using Deep Learning,2025,10.1109/TIM.2025.3548197,Arm,true
+69,R007250,database,An investigation of multimodal EMG-EEG fusion strategies for upper-limb gesture classification,2025,10.1088/1741-2552/ade1f9,Hand/wrist,true
+70,R007274,database,Effects of Image Normalization on CNN-Based EEG--EMG Fusion,2025,10.1109/JSEN.2025.3559438,Arm,true
+71,R007305,database,Neural-Muscular Coupling Analysis for Upper limb Gesture Classification: A Multimodal EEG-EMG Fusion Framework,2026,10.1109/ESIC68176.2026.11495981,Hand/wrist,true
+77,R004566,database,Shoulder--Elbow Joint Angle Prediction Using COANN with Multi-Source Information Integration,2025,10.3390/app15105671,Arm,true
+80,R001735,database,From Electromyography to Brain-Computer Interface Controlled Prosthetic Hand in Rehabilitation Therapy,2024,10.1109/EHB64556.2024.10805673,Mixed arm-hand,false
+81,R001810,database,Toward Biosignals-Free Autonomous Prosthetic Hand Control via Imitation Learning,2025,10.1109/TNSRE.2025.3605579,Hand/wrist,true
+82,R001822,database,Autonomous Slip-Prevention Grip Force Control and Its Potential in Shared Control of Robotic Prosthetic Hands,2026,10.1109/TMRB.2025.3644009,Hand/wrist,true
+84,R002004,database,Neuro-computational modelling of closed-loop prostheses control,2025,10.1109/EMBC58623.2025.11254755,Hand/wrist,true
+85,R002373,database,"The Design and Testing of a Low-Cost Prosthetic Hand for use in Jaipur, India",2025,10.1109/GHTC66843.2025.11266754,Hand/wrist,true
+86,R003077,database,An Adaptive Grasping Multi-Degree-of-Freedom Prosthetic Hand with a Rigid-Flexible Coupling Structure,2025,10.3390/s25196034,Hand/wrist,true
+87,R002911,database,Patient's Healthy-Limb Motion Characteristic-Based Assist-As-Needed Control Strategy for Upper-Limb Rehabilitation Robots,2024,10.3390/s24072082,Arm,false
+88,R004697,database,Velocity field assist-as-needed controller for upper limb rehabilitation with sEMG-based spasticity detection,2026,10.1016/j.mechatronics.2025.103450,Arm,true
+89,R000145,database,Identification of Neuromotor Patterns Associated with Hand Rehabilitation Movements from EMG and EEG Signals,2025,10.1109/ICORR66766.2025.11063054,Hand/wrist,true
+93,R004723,database,Adaptive neuro-fuzzy sliding mode control of the human upper limb during manual wheelchair propulsion: estimation of continuous joint movements using synergy-based extended Kalman filter,2024,10.1007/s00521-024-10001-y,Arm,false
+94,R004729,database,Neural Network-Based Adaptive Sliding Mode Control for Upper Limb Rehabilitation With Disturbance Observer,2025,10.1111/coin.70075,Arm,true
+95,R000430,database,A human-machine-environment interaction system based on VLA model and brain-computer interface,2025,10.1109/SMC58881.2025.11343230,Hand/wrist,true
+96,R004615,database,A Global--Local Fusion Model Exploring Temporal--Spatial Dependence for Multimodal Hand Gesture Recognition,2025,10.1109/TMRB.2025.3550646,Hand/wrist,true
+98,R004757,database,A Physical Human-Robot Interaction Framework for Trajectory Adaptation Based on Human Motion Prediction and Adaptive Impedance Control,2025,10.1109/TASE.2024.3415650,Arm,true
+100,R001945,database,Semi-Autonomous Prosthesis Control Using Minimal Depth Information and Vibrotactile Feedback,2025,10.1109/TMRB.2025.3604104,Hand/wrist,true
+101,R004964,database,Dynamic Manipulation Skill Learning for Tactile Myoelectric Prosthetic Hands in Tool Handling,2026,10.34133/cbsystems.0572,Hand/wrist,true
+102,R005937,database,Reflex regulation of model-based biomimetic control for a tendon-driven prosthetic hand,2025,10.1016/j.bspc.2024.107223,Hand/wrist,true
+104,R003134,database,Tele-Impedance control of a virtual avatar based on EMG and M-IMU sensors: a proof-of-concept,2024,10.1038/s41598-024-68232-x,Arm,false
+107,R004728,database,Self-derived Motion Features from sEMG for Inferring 3D Forearm Trajectories,2026,10.1109/TBME.2026.3686312,Arm,true
+108,R004791,database,Empowering High-Level Spinal Cord Injury Patients in Daily Tasks with a Hybrid Gaze and FEMG-Controlled Assistive Robotic System,2024,10.1109/TNSRE.2024.3443073,Contextual assistive system,false
+109,R004802,database,A Hierarchical Intelligent Rehabilitation Robotic System Based on MI-EEG,2024,10.23919/CCC63176.2024.10662738,Contextual assistive system,false
+110,R006039,database,Hybrid EEG-EMG Control Scheme for Multiple Degrees of Freedom Upper-Limb Prostheses,2025,10.3390/act14080397,Hand/wrist,true
+111,R006256,database,Process mining over sensor data: Goal recognition for powered transhumeral prostheses,2025,10.1016/j.is.2025.102540,Arm,true
+112,R004708,database,Quantum Driven Dynamic Passivity-Based Neuromechanical Control for Wrist Rehabilitation Robot,2025,10.1109/TMRB.2025.3562266,Hand/wrist,true
+114,R006078,database,Context-Aware Semiautonomous Control for Upper-Limb Prostheses,2026,10.1002/aisy.202501043,Hand/wrist,true
+116,R008459,database,Development of a Wearable Robotic Finger System for Eating Support,2025,10.23919/SICEFES67750.2025.11236671,Hand/wrist,true
+117,R002190,database,Muscle-Synergy-Based Signal Rectification Coping with sEMG Sensor Failure for Upper Limb 3D Voluntary Force Estimation,2023,10.1109/ICARM58088.2023.10218883,Arm,false
+119,R002158,database,An Affordances and Electromyography Based Telemanipulation Framework for Control of Robotic Arm-Hand Systems,2023,10.1109/IROS55552.2023.10341955,Mixed arm-hand,false
+120,R003075,database,The LIBRA NeuroLimb: Hybrid Real-Time Control and Mechatronic Design for Affordable Prosthetics in Developing Regions,2023,10.3390/s24010070,Mixed arm-hand,false
+121,R002013,database,Cross-Modal Integration and Transfer Learning Using Fuzzy Logic Techniques for Intelligent Upper Limb Prosthesis,2023,10.1109/TFUZZ.2022.3198172,Mixed arm-hand,false
+122,R002916,database,A Deep Q-Network based hand gesture recognition system for control of robotic platforms,2023,10.1038/s41598-023-34540-x,Mixed arm-hand,false
+123,R000097,database,EEG and EMG fusion-based hand 3D Trajectory Estimation using deep learning model: A preliminary study,2023,10.1109/ICCCNT56998.2023.10306915,Arm,false
+124,R002295,database,Data-Driven Goal Recognition in Transhumeral Prostheses Using Process Mining Techniques,2023,10.1109/ICPM60904.2023.10271945,Arm,false
+125,R004621,database,Learning-Based Motion-Intention Prediction for End-Point Control of Upper-Limb-Assistive Robots,2023,10.3390/s23062998,Arm,false
+126,R004556,database,Assistance level quantification-based human-robot interaction space reshaping for rehabilitation training,2023,10.3389/fnbot.2023.1161007,Arm,false
+127,R003345,database,sEMG-based prediction of human forearm movements utilizing a biomechanical model based on individual anatomical/ physiological measures and a reduced set of optimization parameters,2023,10.1371/journal.pone.0289549,Arm,false
+131,R002210,database,Feasibility Evaluation of Online Classification-based Control for Gross Movement in a 2-DoF Prosthetic Arm,2023,10.1109/EMBC40787.2023.10340270,Arm,false
+132,R006401,database,Enhanced Prosthesis Control Through Improved Shoulder Girdle Motion Recognition Using Time-Dependent Power Spectrum Descriptors and Long Short-Term Memory,2023,10.18280/mmep.100316,Arm,false
+133,R003503,database,Virtual Stiffness: A Novel Biomechanical Approach to Estimate Limb Stiffness of a Multi-Muscle and Multi-Joint System,2023,10.3390/s23020673,Arm,false
+134,,authors’ previous research,Hierarchical Transformer Fusion of Gaze Attention and Muscle Activity for Forearm Movement Estimation,2025,10.1109/TBME.2025.3575202,Arm,true

@@ -1,0 +1,22 @@
+source,stage,count
+database,logged hits summed across 15 streams,6434
+database,imported rows in 21 export files,8852
+database,duplicate rows removed,3998
+database,cover or contents records removed,2
+database,records screened,4852
+database,records excluded before full-text retrieval,4460
+database,reports sought,392
+database,reports not retrieved,9
+database,reports assessed,383
+database,reports not included after retrieval,296
+database,full-text exclusions: single modality,174
+database,full-text exclusions: validation only,14
+database,full-text exclusions: unclear contribution,15
+database,full-text exclusions: outside final windows,54
+database,full-text exclusions: other scope exclusion,39
+database,included reports,87
+authors’ previous research,reports identified and assessed,3
+authors’ previous research,context only,2
+authors’ previous research,included reports,1
+all sources,reports included in synthesis,88
+analysis subset,included reports dated 2025–2026,66
