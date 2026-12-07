@@ -1,22 +1,34 @@
-source,stage,count
-database,logged hits summed across 15 streams,6434
-database,imported rows in 21 export files,8852
-database,duplicate rows removed,3989
-database,cover or contents records removed,4
-database,records screened,4859
-database,records excluded before full-text retrieval,4467
-database,reports sought,392
-database,reports not retrieved,9
-database,reports assessed,383
-database,reports not included after retrieval,296
-database,full-text exclusions: single modality,174
-database,full-text exclusions: validation only,14
-database,full-text exclusions: unclear contribution,15
-database,full-text exclusions: outside final windows,54
-database,full-text exclusions: other scope exclusion,39
-database,included reports,87
-authors’ previous research,reports identified and assessed,3
-authors’ previous research,context only,2
-authors’ previous research,included reports,1
-all sources,reports included in synthesis,88
-analysis subset,included reports dated 2025–2026,66
+source,stage,count,phase
+database,logged hits summed across 15 streams,6434,original selection
+database,imported rows in 21 export files,8852,original selection
+database,duplicate rows removed,3989,original selection
+database,cover or contents records removed,4,original selection
+database,records screened,4859,original selection
+database,records excluded before full-text retrieval,4467,original selection
+database,reports sought,392,original selection
+database,reports not retrieved,9,original selection
+database,reports assessed,383,original selection
+database,reports not included after retrieval,296,original selection
+database,full-text exclusions: single modality,174,original selection
+database,full-text exclusions: validation only,14,original selection
+database,full-text exclusions: unclear contribution,15,original selection
+database,full-text exclusions: outside final windows,54,original selection
+database,full-text exclusions: other scope exclusion,39,original selection
+database,included reports,87,original selection
+authors’ previous research,reports identified and assessed,3,original selection
+authors’ previous research,context only,2,original selection
+authors’ previous research,included reports,1,original selection
+all sources,reports included in synthesis,88,original selection
+analysis subset,included reports dated 2025–2026,66,original selection
+historical sensor-category subset,records reopened from original screening exclusions,61,after sensor-category reassessment
+historical sensor-category subset,overlapping priority records (already among the 61),5,after sensor-category reassessment
+historical sensor-category subset,author form: include,14,after sensor-category reassessment
+historical sensor-category subset,author form: exclude,45,after sensor-category reassessment
+historical sensor-category subset,author form: no entry,2,after sensor-category reassessment
+historical sensor-category subset,terminal: excluded on reassessment,47,after sensor-category reassessment
+historical sensor-category subset,terminal: included,10,after sensor-category reassessment
+historical sensor-category subset,terminal: outside final windows,4,after sensor-category reassessment
+database,included reports,97,after sensor-category reassessment
+authors’ previous research,included reports,1,after sensor-category reassessment
+all sources,reports included in synthesis,98,after sensor-category reassessment
+analysis subset,included reports dated 2025–2026,76,after sensor-category reassessment

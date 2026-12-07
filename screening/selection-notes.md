@@ -1,6 +1,6 @@
-# How the two screening branches join
+# Original screening and the sensor-category reassessment
 
-The database search took place on 17 June 2026. This page reconstructs the recorded screening decisions. The publication windows were revised during screening to reduce the predominance of hand-only work. The figures below describe the corpus obtained under that decision.
+The database search took place on 17 June 2026. This page reconstructs the recorded screening decisions. The publication windows were revised during screening to reduce the predominance of hand-only work. The figures below describe the corpus obtained under that decision. The original two-branch flow below is retained so that the later reassessment can be followed by record ID.
 
 ## What happened to the 144 records from 2023?
 
@@ -16,9 +16,9 @@ The four excluded **before** entering the inventory were R001964, R004460 and R0
 
 The [144-record ledger](records-2023.csv) links these stages by record ID. The abstract decision is provisional. The historical label `Unclear — not included` marks the eight cases sent for a full-text check. It is not their final disposition. The two reason columns ending in `_zh` retain the wording of the original working notes. Page locators are provided where a full text was checked. Blank cells mean the step did not apply or the field was not recorded. Titles and final outcomes can be retrieved by ID in [screened records](records.csv) and [full texts](full-text.csv).
 
-## What do the exclusion labels in Fig. 1(b) count?
+## What do the exclusions in the original two branches count?
 
-The diagram gives each report one disposition at the step when it was excluded. The labels describe the recorded decisions. A method with a single input can also occur among the candidates rejected on reassessment.
+Each report had one disposition at the step when it was excluded. The table records the original screening and retrieval decisions.
 
 | Database reports | 2024–2026 branch | 2023 branch | Both branches |
 | --- | ---: | ---: | ---: |
@@ -37,10 +37,26 @@ The 51 were hand-only reports from 2024. The three were hand/wrist-only reports 
 
 The 133-report working inventory comprised 116 reports from the later branch (167 candidates minus 51 window exclusions) and 17 restored from 2023. Reassessment excluded 39 on scope and seven for insufficient information. The [39 scope decisions](inventory-scope-exclusions.csv) identify each report, its original candidate status and the recorded reason for its final exclusion. For example, R002464 had one decoder input and angle targets from a second device. The latter supplied the training outcome. In R002323 the optical system provided a validation reference. Neither use satisfies the additional-information criterion. They appear in different rows because the decisions were made at different steps.
 
-The separate assessment of the authors’ three previous reports yielded one inclusion, bringing the total to 88.
+The separate assessment of the authors’ three previous reports yielded one inclusion. The original synthesis therefore comprised 87 database-derived reports and one author-identified report.
+
+## Sensor-category reassessment
+
+Commercially available and custom-built sensors were eligible under the revised criteria. The authors revisited 61 original screening exclusions filed under the combined sensor category. All 61 had distinct database record IDs. None had previously appeared in the 392-record database retrieval branch or the original 88-report inventory. An additional five-line priority form covered five of the same records.
+
+| What the author entered on the 61-record form | Records | Outcome under the published windows |
+| --- | ---: | --- |
+| Include | 14 | Ten entered the main synthesis. Four hand-only reports from 2023–2024 are documented separately. |
+| Exclude | 45 | The exclusions are retained. The form did not give a new paper-specific reason for each of these records. |
+| Decision field blank | 2 | See the individual entries for R002926, R003515. |
+
+Four additional papers marked for inclusion studied hand/wrist tasks in 2023 or 2024 and fell outside the hand-only publication window. Their records and the evidence for the anatomical assignment are retained in the reassessment table. Two decision fields on the original form (R002926, R003515) were blank. The subsequent author decisions and their grounds are recorded separately. The [61-row ledger](sensor-reassessment.csv) separates the author’s entry from the publication-window check, its evidence and the final outcome. It retains the five priority-form notes and date strings exactly where entered. The prepared material recorded targeted full-text checks for 11 items and checks of historical records for the other 50. Additional full-text checks of the four early candidates established their hand/wrist targets. The available documentation does not support a count of 61 newly retrieved full texts.
+
+The original 4,859 records partition into 392 reports sought in the original database branches, 61 historical screening exclusions later reopened, and 4,406 original screening exclusions outside this reassessment. The final synthesis contains 87 originally included database reports, 10 further database reports and one report identified from the authors’ previous research (98 total). The 54 original full-text window exclusions comprised 51 later-branch and three earlier-branch records. The four newly assessed out-of-window records arose from the separate 61-record reassessment. The [flow file](flow.csv) labels both the original and updated totals by phase.
+
+Studies reporting similar devices or participants retain distinct publication IDs. The [evidence table](../reports/reassessment-evidence.csv) documents known or possible participant overlap, the task, comparator and limits of each newly included report. Report counts describe publications and cannot establish the number of independent cohorts.
 
 ## Which reports contribute to the anatomical comparison?
 
 The final groups reflect the target or system task. Hand/wrist-only reports address hand or isolated wrist movement or function. Arm reports address arm or proximal-joint movement or control. Mixed reports involve arm and hand/wrist targets or linked commands within one task. Contextual reports address a broader assistive-system task, such as selecting an object for an external robot or issuing a navigation command. The location of an electrode alone does not determine the group. Examples by working-inventory ID include 25 (arm raise, elbow flexion and fist closure) and 108 (object selection and retrieval by an external assistive arm).
 
-The [included-report inventory](../reports/included.csv) identifies 31 arm, 45 hand/wrist, eight mixed and four contextual reports. All four contextual reports came from the 2024–2026 branch. Two dated 2024 (inventory IDs 108 and 109) remained in the broader synthesis because the window restriction in that branch removed hand-only reports. The common 2025–2026 window retains 17 arm, 45 hand/wrist, two mixed and two contextual reports (66 in total). The direct arm versus hand comparison uses 17 and 45 as its denominators. Restricting the included sample to the same years cannot recover studies missed by the original search or screening.
+The [updated inventory](../reports/included.csv) identifies 31 arm, 54 hand/wrist, 9 mixed arm–hand and 4 contextual reports. The original four contextual reports were from the 2024–2026 branch. Two dated 2024 (inventory IDs 108 and 109) remained eligible because the restriction in that branch applied to hand-only reports. The common 2025–2026 window retains 17 arm, 54 hand/wrist, 3 mixed arm–hand and 2 contextual reports (76 in total). The direct arm versus hand comparison uses 17 and 54 as its denominators. Applying the same years to included reports cannot recover studies missed by the original search or screening.

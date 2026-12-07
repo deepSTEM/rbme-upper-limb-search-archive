@@ -14,7 +14,8 @@ exports = read("search/export-manifest.csv")
 imported = read("deduplication/import-map.csv")
 screened = read("screening/records.csv")
 full = read("screening/full-text.csv")
-included = read("reports/included.csv")
+current_inventory = read("reports/included.csv")
+included = [r for r in current_inventory if r["entry_route"] == "original selection"]
 restored = read("screening/restored-2023.csv")
 assert len(log) == 15 and sum(int(row["Records found"]) for row in log) == 6434
 assert len(exports) == 21 and sum(int(row["imported_rows"]) for row in exports) == len(imported) == 8852
@@ -51,16 +52,17 @@ assert len(included) == len({row["doi"].lower() for row in included}) == 88
 assert {row["inventory_id"] for row in full if row["final_disposition"] == "included"} == {row["inventory_id"] for row in included}
 common = [row for row in included if row["in_2025_2026_subset"] == "true"]
 assert len(common) == 66
-flow_counts = {(r["source"], r["stage"]): int(r["count"]) for r in read("screening/flow.csv")}
+flow = read("screening/flow.csv")
+flow_counts = {(r["source"], r["stage"]): int(r["count"]) for r in flow if r["phase"] == "original selection"}
 import_counts = Counter(r["action"] for r in imported)
 assert flow_counts["database", "duplicate rows removed"] == import_counts["duplicate"]
 assert flow_counts["database", "cover or contents records removed"] == import_counts["cover_or_contents"]
 assert flow_counts["database", "records screened"] == len(screened)
 assert flow_counts["database", "records excluded before full-text retrieval"] == len(screened) - len(db)
 assert len([r for r in screened if r["year"] in {"2023","2024","2025","2026"}]) == 1619
-for label, cohort in [("All included", included), ("Common window", common)]:
+for label, cohort in [("Original inclusion", included), ("Original common window", common)]:
     print(label, len(cohort), dict(Counter(row["anatomical_group"] for row in cohort)))
-print("All search, screening and full-text counts passed.")
+print("The original search, screening and full-text counts passed.")
 
 # Join the restoration worksheet to the final ledgers by stable record ID.
 rescreen = read("screening/records-2023.csv")
@@ -108,3 +110,128 @@ assert Counter(r["anatomical_group"] for r in common) == {
     "Arm": 17, "Hand/wrist": 45, "Mixed arm-hand": 2, "Contextual assistive system": 2,
 }
 print("The 144-record restoration branch, the two distinct groups of four, and the 39 inventory exclusions passed.")
+
+# Validate all decisions on the separate sensor-category branch and their joins to
+# both the original screening route and the 98-report current inventory.
+revised = read("screening/sensor-reassessment.csv")
+audit = {r["database_record_id"]: r for r in revised}
+revision_ids = {r["reassessment_id"] for r in revised}
+assert len(audit) == len(revision_ids) == len(revised) == 61
+assert revision_ids == {f"SR{n:02}" for n in range(1,62)}
+assert all(r["historical_disposition"] == selected_screening[k]["disposition"] == "record excluded"
+           for k, r in audit.items())
+assert not set(audit) & {r["database_record_id"] for r in db}
+assert not set(audit) & set(by_id)  # This is not a second selection from the 144-record branch.
+assert len(screened) - len(db) - len(audit) == 4406
+assert Counter(r["author_decision_on_61_record_form"] for r in revised) == {
+    "include": 14, "exclude": 45, "not entered": 2,
+}
+priority = {k for k, r in audit.items() if r["author_decision_on_overlapping_priority_form"] == "include"}
+assert priority == {"R002273", "R002275", "R002299", "R001928", "R002027"}
+for k in priority:
+    assert audit[k]["author_decision_on_61_record_form"] == "include"
+    assert audit[k]["priority_decision_date_as_entered"] == "12/7" and audit[k]["author_reason_on_priority_form"]
+assert all(not r["author_reason_on_priority_form"] and not r["priority_decision_date_as_entered"]
+           for k, r in audit.items() if k not in priority)
+blank = {k for k, r in audit.items() if r["author_decision_on_61_record_form"] == "not entered"}
+assert blank == {"R002926", "R003515"}
+assert all(audit[k]["author_followup_on_blank_form"] and audit[k]["current_outcome"] == "excluded on reassessment" for k in blank)
+assert all(not r["author_followup_on_blank_form"] for k, r in audit.items() if k not in blank)
+assert sum(r["basis_documented_in_prepared_form"] == "targeted full-text check" for r in revised) == 11
+assert Counter(r["current_outcome"] for r in revised) == {
+    "included": 10, "outside final windows": 4, "excluded on reassessment": 47,
+}
+outside = {k for k, r in audit.items() if r["current_outcome"] == "outside final windows"}
+assert outside == {"R002276", "R002125", "R002071", "R002077"}
+assert all(audit[k]["anatomical_group_if_candidate"] == "Hand/wrist" and int(audit[k]["year"]) < 2025
+           and audit[k]["author_decision_on_61_record_form"] == "include" for k in outside)
+old_db_by_id = {r["database_record_id"]: r for r in db}
+for key, screen in selected_screening.items():
+    if key in audit:
+        entry = audit[key]
+        assert screen["reassessment_id"] == entry["reassessment_id"]
+        assert (screen["title"], screen["doi"].lower(), screen["year"]) == (entry["title"], entry["doi"].lower(), entry["year"])
+        expected = entry["current_outcome"]
+    else:
+        assert screen["reassessment_id"] == ""
+        expected = old_db_by_id[key]["final_disposition"] if key in old_db_by_id else "excluded at screening"
+    assert screen["current_outcome"] == expected
+
+new_reports = {r["database_record_id"]: r for r in current_inventory if r["entry_route"] == "sensor-category reassessment"}
+assert set(new_reports) == {k for k, r in audit.items() if r["current_outcome"] == "included"}
+assert set(new_reports).isdisjoint({r["database_record_id"] for r in included})
+assert len({r["doi"].strip().lower() for r in current_inventory}) == len(current_inventory) == 98
+assert len({r["inventory_id"] for r in current_inventory}) == len(current_inventory)
+for key, r in new_reports.items():
+    entry = audit[key]
+    assert entry["included_inventory_id"] == r["inventory_id"]
+    assert entry["doi"].lower() == r["doi"].lower() and entry["year"] == r["year"]
+    assert entry["technical_or_window_check"] and r["anatomical_group"] == entry["anatomical_group_if_candidate"]
+    assert r["year"] in {"2025","2026"} and r["in_2025_2026_subset"] == "true"
+assert all(not r["included_inventory_id"] for k, r in audit.items() if k not in new_reports)
+evidence = read("reports/reassessment-evidence.csv")
+assert len(evidence) == len(new_reports) and {r["database_record_id"] for r in evidence} == set(new_reports)
+for r in evidence:
+    new = new_reports[r["database_record_id"]]
+    assert (r["inventory_id"], r["doi"].lower(), r["database_year"], r["anatomical_group"]) == (new["inventory_id"], new["doi"].lower(), new["year"], new["anatomical_group"])
+    assert r["authors_as_exported"] and r["source_as_exported"] and r["doi_url"] == "https://doi.org/" + new["doi"]
+    assert all(r[k] for k in ("comparison_design", "primary_source_locator", "interpretation_limit", "validation_design",
+                              "population_and_task", "quantitative_findings_and_qualifications", "application_category"))
+assert Counter(r["comparison_category_in_manuscript"] for r in evidence) == {
+    "Information contrasts only": 3, "Bundled pipeline only": 1, "Both contrast types": 3, "Other comparisons": 3,
+}
+assert Counter(r["tested_setting_stage"] for r in evidence) == {"3": 6, "5": 1, "6": 1, "7": 2}
+database_included = {r["database_record_id"] for r in current_inventory if r["source"] == "database"}
+assert database_included == {r["record_id"] for r in screened if r["current_outcome"] == "included"}
+assert len(database_included) == 97 and len(current_inventory) - len(database_included) == 1
+current_common = [r for r in current_inventory if r["in_2025_2026_subset"] == "true"]
+for r in current_inventory:
+    assert (r["year"] in {"2025", "2026"}) == (r["in_2025_2026_subset"] == "true")
+assert len(current_common) == 76
+assert Counter(r["anatomical_group"] for r in current_inventory) == {
+    "Arm": 31, "Hand/wrist": 54, "Mixed arm-hand": 9, "Contextual assistive system": 4,
+}
+assert Counter(r["anatomical_group"] for r in current_common) == {
+    "Arm": 17, "Hand/wrist": 54, "Mixed arm-hand": 3, "Contextual assistive system": 2,
+}
+
+# Verify every published flow value, and keep original and current figures separate.
+old_expected = {
+    ("database", "logged hits summed across 15 streams"): sum(int(r["Records found"]) for r in log),
+    ("database", "imported rows in 21 export files"): len(imported),
+    ("database", "duplicate rows removed"): import_counts["duplicate"],
+    ("database", "cover or contents records removed"): import_counts["cover_or_contents"],
+    ("database", "records screened"): len(screened),
+    ("database", "records excluded before full-text retrieval"): len(screened)-len(db),
+    ("database", "reports sought"): len(db),
+    ("database", "reports not retrieved"): sum(r["final_disposition"] == "not retrieved" for r in db),
+    ("database", "reports assessed"): sum(r["final_disposition"] != "not retrieved" for r in db),
+    ("database", "reports not included after retrieval"): sum(r["final_disposition"] not in {"not retrieved","included"} for r in db),
+    ("database", "included reports"): sum(r["final_disposition"] == "included" for r in db),
+    ("authors’ previous research", "reports identified and assessed"): len(other),
+    ("authors’ previous research", "context only"): sum(r["final_disposition"] == "context only" for r in other),
+    ("authors’ previous research", "included reports"): sum(r["final_disposition"] == "included" for r in other),
+    ("all sources", "reports included in synthesis"): len(included),
+    ("analysis subset", "included reports dated 2025–2026"): len(common),
+}
+old_reasons = Counter(r["final_disposition"] for r in db)
+old_expected.update({("database", "full-text exclusions: " + k): v for k,v in old_reasons.items() if k not in {"not retrieved","included"}})
+assert flow_counts == old_expected
+current_flow = {(r["source"], r["stage"]): int(r["count"]) for r in flow if r["phase"] == "after sensor-category reassessment"}
+subset = "historical sensor-category subset"
+new_expected = {
+    (subset, "records reopened from original screening exclusions"): len(revised),
+    (subset, "overlapping priority records (already among the 61)"): len(priority),
+    ("database", "included reports"): len(database_included),
+    ("authors’ previous research", "included reports"): len(current_inventory)-len(database_included),
+    ("all sources", "reports included in synthesis"): len(current_inventory),
+    ("analysis subset", "included reports dated 2025–2026"): len(current_common),
+}
+form_labels = {"include": "include", "exclude": "exclude", "not entered": "no entry"}
+form_counts = Counter(r["author_decision_on_61_record_form"] for r in revised)
+new_expected.update({(subset, "author form: "+form_labels[k]): v for k,v in form_counts.items()})
+new_expected.update({(subset, "terminal: "+k): v for k,v in Counter(r["current_outcome"] for r in revised).items()})
+assert current_flow == new_expected
+assert len(flow) == len(old_expected)+len(new_expected)
+print("Reopened 61 original exclusions (including all five priority forms): 10 included, 4 outside the window, 47 excluded.")
+print("Current inclusion: 97 database-derived reports and one author-identified report; 98 total, 76 in 2025–2026.")
