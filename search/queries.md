@@ -1,6 +1,6 @@
 # Database search strategies
 
-Search date: 17 June 2026. Each block reproduces the query text in the original log. Apply the interface filters recorded below each stream. Search fields embedded in a query appear in the query itself. An interface field selector that was not recorded cannot be recovered from a plain-text query. The database interfaces have not been rerun for this release.
+Search date: 17 June 2026. Each block reproduces the query text in the original log. Apply the interface filters recorded below each stream. Search fields embedded in a query appear in the query itself. An interface field selector that was not recorded cannot be recovered from a plain-text query. A [retrospective check of the Scopus main stream](scopus-main-reconciliation.md#live-check-on-7-december-2026) tested the logged query on 7 December 2026. All counts recorded for the original search below refer to 17 June.
 
 ## Scopus · main
 

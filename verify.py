@@ -138,6 +138,25 @@ assert blank == {"R002926", "R003515"}
 assert all(audit[k]["author_followup_on_blank_form"] and audit[k]["current_outcome"] == "excluded on reassessment" for k in blank)
 assert all(not r["author_followup_on_blank_form"] for k, r in audit.items() if k not in blank)
 assert sum(r["basis_documented_in_prepared_form"] == "targeted full-text check" for r in revised) == 11
+
+# Later author clarification applies to the 45 exclusions recorded on the original form.
+clarification_fields = ("historical_modality_coding", "author_clarification_date", "author_clarification_basis",
+                        "author_clarification_of_exclusion", "source_check_for_clarification")
+excluded_on_form = {k for k, r in audit.items() if r["author_decision_on_61_record_form"] == "exclude"}
+assert len(excluded_on_form) == 45
+assert all(not any(r[c] for c in clarification_fields) for k, r in audit.items() if k not in excluded_on_form)
+assert all(audit[k]["author_clarification_date"] == "2026-12-07" and audit[k]["author_clarification_of_exclusion"]
+           for k in excluded_on_form)
+groups = {k: audit[k]["historical_modality_coding"].partition("|")[0].strip() for k in excluded_on_form}
+assert Counter(groups.values()) == {"Single-modal": 40, "Single-modal comparison": 2, "Multi-modal (closed-loop)": 1,
+                                    "Multi-modal (proposed)": 1, "Multi-modal (assessment)": 1}
+comparisons = {k for k, v in groups.items() if v == "Single-modal comparison"}
+individual = {k for k, v in groups.items() if v.startswith("Multi-modal (")}
+assert comparisons == {"R002406", "R006134"} and individual == {"R001986", "R002350", "R002239"}
+assert all(audit[k]["author_clarification_basis"] == ("record-specific explanation" if k in individual
+           else "group rule applied to historical coding") for k in excluded_on_form)
+assert len({audit[k]["author_clarification_of_exclusion"] for k in excluded_on_form - individual}) == 1
+assert {k for k, r in audit.items() if r["source_check_for_clarification"]} == comparisons | individual
 assert Counter(r["current_outcome"] for r in revised) == {
     "included": 10, "outside final windows": 4, "excluded on reassessment": 47,
 }
@@ -235,3 +254,37 @@ assert current_flow == new_expected
 assert len(flow) == len(old_expected)+len(new_expected)
 print("Reopened 61 original exclusions (including all five priority forms): 10 included, 4 outside the window, 47 excluded.")
 print("Current inclusion: 97 database-derived reports and one author-identified report; 98 total, 76 in 2025–2026.")
+
+# Compare the two original Scopus exports with the separately dated platform replay.
+scopus_history = read("search/scopus-main-eids.csv")
+scopus_live = read("search/scopus-main-replay-2026-12-07.csv")
+historical_ids = {row["scopus_eid"]: row for row in scopus_history}
+assert len(historical_ids) == len(scopus_history) == 318
+assert len({r["eid"] for r in scopus_live}) == len(scopus_live) == 393
+
+def present(column):
+    return {r["eid"] for r in scopus_live if r[column] == "1"}
+
+csv_ids, bib_ids = present("june_main_csv"), present("june_main_bibtex")
+assert (len(csv_ids), len(bib_ids), len(csv_ids & bib_ids)) == (288, 314, 284)
+assert csv_ids | bib_ids == set(historical_ids)
+for eid, row in historical_ids.items():
+    expected = "both" if eid in csv_ids & bib_ids else ("CSV only" if eid in csv_ids else "BibTeX only")
+    assert row["in_main_export"] == expected
+assert {row["scopus_eid"] for row in scopus_history if row["screening_outcome"] == "included"} <= csv_ids & bib_ids
+assert sum(row["screening_outcome"] == "included" for row in scopus_history) == 19
+raw = present("dec07_logged_query_year_language")
+subject = present("dec07_after_subject_areas")
+documents = present("dec07_before_book_series_exclusion")
+final = present("dec07_logged_query_all_filters")
+draft = present("dec07_earlier_proximity_with_all_filters")
+assert draft < final < documents < subject < raw
+assert [len(x) for x in (raw, subject, documents, final, draft)] == [375, 358, 337, 325, 323]
+assert [len(csv_ids & x) for x in (raw, subject, documents, final, draft)] == [288, 288, 288, 288, 287]
+assert [len(bib_ids & x) for x in (raw, subject, documents, final, draft)] == [296, 296, 296, 284, 283]
+assert documents - final <= bib_ids - csv_ids
+assert final - draft == {"2-s2.0-105048346561", "2-s2.0-85203664026"}
+target = bib_ids - raw
+assert len(target) == 18 and target == present("dec07_targeted_18_by_eid") == present("dec07_targeted_18_positive_blocks_year_language")
+assert all(r["dec07_targeted_18_with_logged_exclusions"] == ("0" if r["eid"] in target else "") for r in scopus_live)
+print("Scopus main exports: 284 shared, 4 CSV-only and 30 BibTeX-only. December replay: 325 under the logged conditions.")
