@@ -1,0 +1,40 @@
+inventory_id,database_record_id,doi,branch,initial_cohort,archived_disposition,archived_final_reason
+6,R005929,10.1109/metroxraine66377.2025.11340137,2024–2026,Multi-modal,other scope exclusion,One sensing modality; model transfer does not add another measured source.
+9,R000232,10.1109/iccad60883.2024.10553805,2024–2026,Multi-modal,other scope exclusion,sEMG-only decoder; angle references are primary targets.
+10,R000277,10.1109/jsen.2026.3690638,2024–2026,Multi-modal,other scope exclusion,sEMG-only classification/calibration; no additional measured input.
+12,R001768,10.1109/iconstem65670.2025.11374762,2024–2026,Multi-modal,other scope exclusion,Slip model and EMG classifier not established as one implemented pipeline.
+19,R002444,10.1109/jbhi.2025.3622729,2024–2026,Multi-modal,other scope exclusion,EEG-only transition model.
+20,R000360,10.1109/icetci61221.2024.10594132,2024–2026,Multi-modal,other scope exclusion,MMG-only regression with primary kinematic labels.
+21,R001789,10.1109/embc53108.2024.10782260,2024–2026,Multi-modal,other scope exclusion,EMG-only trajectory model and transfer.
+22,R001970,10.1109/access.2026.3692583,2024–2026,Multi-modal,other scope exclusion,HD-EMG-only position/force decoding.
+24,R002143,10.1109/icerai69511.2026.11494485,2024–2026,Multi-modal,other scope exclusion,EMG-only estimation; reference measurements supply labels.
+37,R001795,10.23919/iccas66577.2025.11301401,2024–2026,Multi-modal,other scope exclusion,HD-EMG-only force model; force is the primary outcome.
+38,R001974,10.1109/qpain69676.2026.11546593,2024–2026,Multi-modal,other scope exclusion,Single-modality EMG feature selection for force.
+40,R002306,10.1109/bsn66969.2025.11337520,2024–2026,Multi-modal,other scope exclusion,One IMU command modality; retained only as contextual comparison.
+41,R002329,10.1109/icorr66766.2025.11062957,2024–2026,Multi-modal,other scope exclusion,EMG and FMG compared as separate predictors; no joint method.
+44,R002464,10.1109/ius62464.2025.11201821,2024–2026,Multi-modal,other scope exclusion,US-only decoder; IMU provides ordinary angle labels/reference.
+45,R002736,10.1109/metroxraine66377.2025.11340347,2024–2026,Multi-modal,other scope exclusion,"EEG/EMG relationship/artefact comparison, not a demonstrated joint decoder."
+48,R003888,10.1016/j.jelekin.2025.102976,2024–2026,Multi-modal,other scope exclusion,Single HD-EMG modality; decomposition/mapping method comparison.
+50,R003990,10.3390/s25134119,2024–2026,Multi-modal,other scope exclusion,EMG-only model or training strategy.
+53,R006379,10.1007/s11370-026-00721-6,2024–2026,Multi-modal,other scope exclusion,No qualifying additional measured source in the decoding method.
+62,R007339,10.3390/s24092827,2024–2026,Multi-modal,other scope exclusion,EMG-only kinematic model; motion measurements are primary labels.
+63,R002288,10.1109/iros60139.2025.11247077,2024–2026,Multi-modal,other scope exclusion,Single-modality subspace/transfer alignment.
+72,R000169,10.1109/romoco60539.2024.10604297,2024–2026,Multi-modal,other scope exclusion,Single-modality decoding; other measurements are references only.
+73,R001831,10.1109/icecs66544.2025.11270549,2024–2026,Multi-modal,other scope exclusion,No qualifying multisource estimation/control method established.
+74,R003724,10.1038/s41598-025-16268-y,2024–2026,Multi-modal,other scope exclusion,Single-modality method or noneligible additional sensing role.
+75,R004817,10.1109/jbhi.2025.3589889,2024–2026,Multi-modal,other scope exclusion,No implemented additional measured contribution to the target method.
+76,R003144,10.1038/s41597-025-04552-5,2024–2026,Multi-modal,other scope exclusion,Multisensor dataset/resource without a qualifying fusion comparison.
+79,R002238,10.23919/acc60939.2024.10644711,2024–2026,Multi-modal,other scope exclusion,Single-source prediction/calibration.
+83,R001921,10.1109/memea60663.2024.10596729,2024–2026,Multi-modal,other scope exclusion,Single-source physiological estimation/adaptation.
+90,R000285,10.1109/tnsre.2025.3541227,2024–2026,Multi-modal,other scope exclusion,HD-EMG force adaptation; force is a primary target.
+91,R000372,10.1109/icra55743.2025.11128839,2024–2026,Multi-modal,other scope exclusion,HD-EMG fatigue adaptation; ordinary force labels only.
+92,R004617,10.1109/embc53108.2024.10782746,2024–2026,Multi-modal,other scope exclusion,Single-source model/representation.
+97,R003410,10.1038/s41597-025-06174-3,2024–2026,Multi-modal,other scope exclusion,Dataset/resource only; no demonstrated fusion method.
+99,R001718,10.1109/tnsre.2025.3555100,2024–2026,Multi-modal,other scope exclusion,EMG protocol study; ordinary video labels and generic safety do not establish fusion.
+106,R004698,10.1109/access.2024.3447275,2024–2026,Multi-modal,other scope exclusion,Segmented EMG-only movement classification.
+113,R004669,10.1016/j.measurement.2025.116836,2024–2026,Multi-modal,other scope exclusion,EEG-only alignment/transfer.
+115,R000329,10.1109/icee67339.2025.11213879,2024–2026,Multi-modal,other scope exclusion,EEG-only continuous movement model.
+118,R002906,10.3934/mbe.2023152,2023,Restored from 2023 branch,other scope exclusion,EMG-only temporal estimation.
+128,R003624,10.7554/elife.87317,2023,Restored from 2023 branch,other scope exclusion,Provided target parameters plus one motion modality; not independent target inference.
+129,R002097,10.1109/embc40787.2023.10340594,2023,Restored from 2023 branch,other scope exclusion,EMG regression with ordinary final force labels.
+130,R002922,10.1038/s41598-023-30716-7,2023,Restored from 2023 branch,other scope exclusion,EMG-only event/onset prediction; joystick supplies event timing.

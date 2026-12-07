@@ -61,3 +61,50 @@ assert len([r for r in screened if r["year"] in {"2023","2024","2025","2026"}]) 
 for label, cohort in [("All included", included), ("Common window", common)]:
     print(label, len(cohort), dict(Counter(row["anatomical_group"] for row in cohort)))
 print("All search, screening and full-text counts passed.")
+
+# Join the restoration worksheet to the final ledgers by stable record ID.
+rescreen = read("screening/records-2023.csv")
+by_id = {row["record_id"]: row for row in rescreen}
+assert len(by_id) == len(rescreen) == 144
+assert all(row["year"] == selected_screening[key]["year"] == "2023" for key, row in by_id.items())
+assert all(row["database_screening_disposition"] == selected_screening[key]["disposition"]
+           for key, row in by_id.items())
+assert Counter(row["abstract_screen_decision"] for row in rescreen) == {
+    "Exclude — hand-only 2023": 101, "Exclude — multi-modal not demonstrated": 7,
+    "Exclude — original scope": 8, "Exclude — review": 7,
+    "Include": 13, "Unclear — not included": 8,
+}
+early_full = {r["database_record_id"]: r for r in db if r["branch"] == "2023"}
+later_reviews = [r for r in screened if r["year"] in {"2024", "2025", "2026"}
+                 and r["disposition"] == "record excluded" and r["reason_or_final_outcome"] == "review"]
+assert len(later_reviews) == 20
+assert len(by_id) + len(later_reviews) + sum(r["branch"] == "2024–2026" for r in db) == 535
+kept = {r["database_record_id"] for r in restored}
+direct = {k for k, r in by_id.items() if r["abstract_screen_decision"] == "Include"}
+targeted = {k for k, r in by_id.items() if r["targeted_full_text_decision"]}
+assert not direct & targeted and direct | targeted == set(early_full)
+assert {k for k, r in by_id.items() if r["inventory_id"]} == kept
+assert len(targeted & kept) == 4 and len(direct & kept) == 13
+prior_exclusions = set(early_full) - kept
+late_exclusions = {k for k in kept if early_full[k]["final_disposition"] == "other scope exclusion"}
+assert prior_exclusions == {"R001964", "R004460", "R006038", "R002323"}
+assert late_exclusions == {"R002097", "R002906", "R002922", "R003624"}
+assert len(direct - late_exclusions) == 10 and len((targeted & kept) - late_exclusions) == 3
+assert early_full["R002323"]["final_disposition"] == "validation only"
+assert all(early_full[k]["final_disposition"] == "outside final windows" for k in prior_exclusions - {"R002323"})
+scope = {r["database_record_id"]: r for r in read("screening/inventory-scope-exclusions.csv")}
+assert len(scope) == 39
+assert set(scope) == {r["database_record_id"] for r in db if r["final_disposition"] == "other scope exclusion"}
+for row in db:
+    key = row["database_record_id"]
+    if key in scope:
+        assert scope[key]["inventory_id"] == row["inventory_id"]
+        assert scope[key]["archived_final_reason"] == row["recorded_reason_or_role_summary"]
+        assert scope[key]["branch"] == row["branch"]
+branch_counts = Counter((r["branch"], r["final_disposition"]) for r in db)
+assert (branch_counts["2024–2026", "outside final windows"], branch_counts["2023", "outside final windows"]) == (51, 3)
+assert (branch_counts["2024–2026", "other scope exclusion"], branch_counts["2023", "other scope exclusion"]) == (35, 4)
+assert Counter(r["anatomical_group"] for r in common) == {
+    "Arm": 17, "Hand/wrist": 45, "Mixed arm-hand": 2, "Contextual assistive system": 2,
+}
+print("The 144-record restoration branch, the two distinct groups of four, and the 39 inventory exclusions passed.")
