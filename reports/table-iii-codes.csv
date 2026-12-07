@@ -17,12 +17,12 @@ inventory_id,record_id,doi,year,anatomical_group,table_column,runtime_family,val
 25,R002153,10.1109/iros58592.2024.10801364,2024,Mixed arm-hand,outside_B_D,other,other,,M,5,foundational
 26,R004608,10.1109/access.2025.3577996,2025,Hand/wrist,hand_common,other,other,other,F,3,foundational
 27,R007333,10.1109/iatmsi68868.2026.11465540,2026,Hand/wrist,hand_common,other,other,healthy,M,3,foundational
-28,R003839,10.1038/s41597-025-05852-6,2025,Hand/wrist,hand_common,imu,trial,healthy,B,3,foundational
+28,R003839,10.1038/s41597-025-05852-6,2025,Hand/wrist,hand_common,imu,trial,healthy,MB,3,foundational
 29,R000316,10.1109/sii59315.2025.10870911,2025,Arm,arm_common,imu,trial,healthy,F,3,foundational
 31,R007199,10.1109/southeastcon56624.2025.10971725,2025,Hand/wrist,hand_common,other,participant,healthy,M,3,foundational
 32,R007332,10.1007/s10846-025-02319-z,2025,Arm,arm_common,imu,other,other,B,3,foundational
 33,R000341,10.1109/embc58623.2025.11252887,2025,Arm,arm_common,imu,trial,other,M,3,foundational
-34,R000343,10.1109/iccr67387.2025.11291739,2025,Hand/wrist,hand_common,other,other,healthy,U,3,foundational
+34,R000343,10.1109/iccr67387.2025.11291739,2025,Hand/wrist,hand_common,other,other,healthy,M,3,foundational
 35,R001743,10.1109/iceeng64546.2025.11031258,2025,Hand/wrist,hand_common,imu,other,healthy,F,3,foundational
 36,R001775,10.1109/ccic68129.2026.11485890,2026,Hand/wrist,hand_common,other,other,other,F,4,foundational
 39,R002028,10.1109/tfuzz.2024.3438805,2025,Hand/wrist,hand_common,contact,other,other,F,5,foundational
@@ -46,7 +46,7 @@ inventory_id,record_id,doi,year,anatomical_group,table_column,runtime_family,val
 69,R007250,10.1088/1741-2552/ade1f9,2025,Hand/wrist,hand_common,other,participant,healthy,M,3,foundational
 70,R007274,10.1109/jsen.2025.3559438,2025,Arm,arm_common,other,trial,healthy,M,3,foundational
 71,R007305,10.1109/esic68176.2026.11495981,2026,Hand/wrist,hand_common,other,other,healthy,M,3,foundational
-77,R004566,10.3390/app15105671,2025,Arm,arm_common,imu,other,healthy,U,3,foundational
+77,R004566,10.3390/app15105671,2025,Arm,arm_common,imu,other,healthy,M,3,foundational
 80,R001735,10.1109/ehb64556.2024.10805673,2024,Mixed arm-hand,outside_B_D,imu,other,,F,5,foundational
 81,R001810,10.1109/tnsre.2025.3605579,2025,Hand/wrist,hand_common,combined,other,mixed,B,7,limb
 82,R001822,10.1109/tmrb.2025.3644009,2026,Hand/wrist,hand_common,combined,other,healthy,M,6,foundational
