@@ -1,0 +1,99 @@
+inventory_id,record_id,doi,year,anatomical_group,table_column,runtime_family,validation_group,population_group,comparison_group,deployment_level,application_group
+1,R000271,10.1109/tase.2025.3637151,2026,Arm,arm_common,other,other,healthy,F,3,foundational
+2,R001844,10.1109/tnsre.2025.3558687,2025,Hand/wrist,hand_common,combined,other,mixed,B,5,foundational
+3,R003245,10.3390/s26041213,2026,Hand/wrist,hand_common,other,trial,healthy,M,3,foundational
+4,R001952,10.1109/jbhi.2025.3567713,2025,Hand/wrist,hand_common,combined,other,mixed,B,5,foundational
+5,R002693,10.1109/icassp55912.2026.11460574,2026,Hand/wrist,hand_common,imu,trial,healthy,M,3,foundational
+7,R000305,10.1109/tim.2025.3572159,2025,Hand/wrist,hand_common,other,other,healthy,B,3,foundational
+8,R002254,10.1109/icra55743.2025.11127944,2025,Hand/wrist,hand_common,other,trial,healthy,M,3,foundational
+11,R000417,10.1109/tase.2025.3552446,2025,Arm,arm_common,contact,other,healthy,B,6,other
+13,R001825,10.1109/tnsre.2025.3573917,2025,Hand/wrist,hand_common,contact,other,mixed,F,7,limb
+14,R002017,10.1109/tnsre.2024.3450973,2024,Arm,arm_extension,vision,other,healthy,B,5,foundational
+15,R002088,10.1109/lra.2024.3433751,2024,Arm,arm_extension,vision,other,mixed,B,5,foundational
+16,R001813,10.1109/icma65362.2025.11120737,2025,Mixed arm-hand,outside_B_D,imu,other,,F,3,foundational
+17,R001912,10.1109/access.2025.3634486,2025,Hand/wrist,hand_common,imu,trial,healthy,M,3,foundational
+18,R001934,10.1109/tase.2025.3615137,2025,Hand/wrist,hand_common,combined,other,mixed,B,7,limb
+23,R002105,10.1109/tnsre.2025.3567392,2025,Hand/wrist,hand_common,combined,other,mixed,B,7,limb
+25,R002153,10.1109/iros58592.2024.10801364,2024,Mixed arm-hand,outside_B_D,other,other,,M,5,foundational
+26,R004608,10.1109/access.2025.3577996,2025,Hand/wrist,hand_common,other,other,other,F,3,foundational
+27,R007333,10.1109/iatmsi68868.2026.11465540,2026,Hand/wrist,hand_common,other,other,healthy,M,3,foundational
+28,R003839,10.1038/s41597-025-05852-6,2025,Hand/wrist,hand_common,imu,trial,healthy,B,3,foundational
+29,R000316,10.1109/sii59315.2025.10870911,2025,Arm,arm_common,imu,trial,healthy,F,3,foundational
+31,R007199,10.1109/southeastcon56624.2025.10971725,2025,Hand/wrist,hand_common,other,participant,healthy,M,3,foundational
+32,R007332,10.1007/s10846-025-02319-z,2025,Arm,arm_common,imu,other,other,B,3,foundational
+33,R000341,10.1109/embc58623.2025.11252887,2025,Arm,arm_common,imu,trial,other,M,3,foundational
+34,R000343,10.1109/iccr67387.2025.11291739,2025,Hand/wrist,hand_common,other,other,healthy,U,3,foundational
+35,R001743,10.1109/iceeng64546.2025.11031258,2025,Hand/wrist,hand_common,imu,other,healthy,F,3,foundational
+36,R001775,10.1109/ccic68129.2026.11485890,2026,Hand/wrist,hand_common,other,other,other,F,4,foundational
+39,R002028,10.1109/tfuzz.2024.3438805,2025,Hand/wrist,hand_common,contact,other,other,F,5,foundational
+42,R002360,10.1109/icra55743.2025.11128022,2025,Hand/wrist,hand_common,contact,trial,healthy,B,6,foundational
+46,R003067,10.1038/s41467-025-65965-9,2025,Hand/wrist,hand_common,contact,other,mixed,M,7,limb
+47,R003215,10.3390/s25165187,2025,Contextual assistive system,outside_B_D,vision,other,,F,5,foundational
+49,R003971,10.3390/s25226984,2025,Hand/wrist,hand_common,imu,trial,mixed,M,3,foundational
+51,R005978,10.1016/j.engappai.2024.109949,2025,Hand/wrist,hand_common,other,other,other,F,5,foundational
+54,R002353,10.1109/ro-man63969.2025.11217784,2025,Hand/wrist,hand_common,vision,other,healthy,B,6,foundational
+55,R006336,10.3390/s25185920,2025,Arm,arm_common,imu,trial,mixed,M,3,foundational
+56,R001839,10.1109/compas67506.2025.11381831,2025,Mixed arm-hand,outside_B_D,imu,other,,F,4,foundational
+57,R002186,10.1109/tim.2026.3699637,2026,Hand/wrist,hand_common,other,other,healthy,B,3,foundational
+58,R002392,10.1109/jsen.2025.3565766,2025,Hand/wrist,hand_common,vision,other,other,B,3,foundational
+59,R003018,10.1109/tnsre.2025.3549376,2025,Arm,arm_common,contact,other,clinical,B,7,other
+60,R004577,10.1007/s41315-026-00526-x,2026,Hand/wrist,hand_common,imu,other,healthy,B,6,foundational
+61,R004722,10.1109/tfuzz.2025.3611266,2025,Arm,arm_common,other,other,healthy,B,6,other
+64,R006236,10.1115/1.4068887,2025,Hand/wrist,hand_common,other,trial,healthy,M,5,foundational
+65,R002080,10.1109/jsen.2025.3542902,2025,Hand/wrist,hand_common,imu,other,mixed,M,3,foundational
+66,R002958,10.3390/s25175568,2025,Contextual assistive system,outside_B_D,vision,other,,F,2,foundational
+68,R004651,10.1109/tim.2025.3548197,2025,Arm,arm_common,imu,trial,healthy,B,3,foundational
+69,R007250,10.1088/1741-2552/ade1f9,2025,Hand/wrist,hand_common,other,participant,healthy,M,3,foundational
+70,R007274,10.1109/jsen.2025.3559438,2025,Arm,arm_common,other,trial,healthy,M,3,foundational
+71,R007305,10.1109/esic68176.2026.11495981,2026,Hand/wrist,hand_common,other,other,healthy,M,3,foundational
+77,R004566,10.3390/app15105671,2025,Arm,arm_common,imu,other,healthy,U,3,foundational
+80,R001735,10.1109/ehb64556.2024.10805673,2024,Mixed arm-hand,outside_B_D,imu,other,,F,5,foundational
+81,R001810,10.1109/tnsre.2025.3605579,2025,Hand/wrist,hand_common,combined,other,mixed,B,7,limb
+82,R001822,10.1109/tmrb.2025.3644009,2026,Hand/wrist,hand_common,combined,other,healthy,M,6,foundational
+84,R002004,10.1109/embc58623.2025.11254755,2025,Hand/wrist,hand_common,contact,other,healthy,M,5,foundational
+85,R002373,10.1109/ghtc66843.2025.11266754,2025,Hand/wrist,hand_common,imu,other,mixed,F,6,foundational
+86,R003077,10.3390/s25196034,2025,Hand/wrist,hand_common,contact,other,healthy,B,6,foundational
+87,R002911,10.3390/s24072082,2024,Arm,arm_extension,contact,other,healthy,B,6,other
+88,R004697,10.1016/j.mechatronics.2025.103450,2026,Arm,arm_common,contact,other,mixed,B,7,other
+89,R000145,10.1109/icorr66766.2025.11063054,2025,Hand/wrist,hand_common,other,other,healthy,M,3,foundational
+93,R004723,10.1007/s00521-024-10001-y,2024,Arm,arm_extension,other,other,clinical,F,1,other
+94,R004729,10.1111/coin.70075,2025,Arm,arm_common,vision,other,other,B,1,foundational
+95,R000430,10.1109/smc58881.2025.11343230,2025,Hand/wrist,hand_common,vision,trial,other,F,5,foundational
+96,R004615,10.1109/tmrb.2025.3550646,2025,Hand/wrist,hand_common,imu,trial,other,F,3,foundational
+98,R004757,10.1109/tase.2024.3415650,2025,Arm,arm_common,contact,other,healthy,B,6,other
+100,R001945,10.1109/tmrb.2025.3604104,2025,Hand/wrist,hand_common,vision,other,healthy,B,6,foundational
+101,R004964,10.34133/cbsystems.0572,2026,Hand/wrist,hand_common,contact,other,mixed,MB,7,limb
+102,R005937,10.1016/j.bspc.2024.107223,2025,Hand/wrist,hand_common,other,other,clinical,M,7,limb
+104,R003134,10.1038/s41598-024-68232-x,2024,Arm,arm_extension,imu,other,healthy,M,5,foundational
+107,R004728,10.1109/tbme.2026.3686312,2026,Arm,arm_common,other,trial,healthy,M,3,foundational
+108,R004791,10.1109/tnsre.2024.3443073,2024,Contextual assistive system,outside_B_D,vision,other,,B,7,other
+109,R004802,10.23919/ccc63176.2024.10662738,2024,Contextual assistive system,outside_B_D,vision,other,,F,6,foundational
+110,R006039,10.3390/act14080397,2025,Hand/wrist,hand_common,other,other,healthy,M,3,foundational
+111,R006256,10.1016/j.is.2025.102540,2025,Arm,arm_common,vision,trial,healthy,B,5,foundational
+112,R004708,10.1109/tmrb.2025.3562266,2025,Hand/wrist,hand_common,contact,other,healthy,B,6,other
+114,R006078,10.1002/aisy.202501043,2026,Hand/wrist,hand_common,vision,other,healthy,B,6,foundational
+116,R008459,10.23919/sicefes67750.2025.11236671,2025,Hand/wrist,hand_common,vision,other,healthy,F,6,foundational
+117,R002190,10.1109/icarm58088.2023.10218883,2023,Arm,arm_extension,vision,trial,healthy,B,3,foundational
+119,R002158,10.1109/iros55552.2023.10341955,2023,Mixed arm-hand,outside_B_D,vision,other,,B,5,other
+120,R003075,10.3390/s24010070,2023,Mixed arm-hand,outside_B_D,other,other,,F,7,limb
+121,R002013,10.1109/tfuzz.2022.3198172,2023,Mixed arm-hand,outside_B_D,vision,other,,M,7,limb
+122,R002916,10.1038/s41598-023-34540-x,2023,Mixed arm-hand,outside_B_D,imu,other,,F,5,foundational
+123,R000097,10.1109/icccnt56998.2023.10306915,2023,Arm,arm_extension,other,other,healthy,F,3,foundational
+124,R002295,10.1109/icpm60904.2023.10271945,2023,Arm,arm_extension,vision,trial,healthy,B,3,foundational
+125,R004621,10.3390/s23062998,2023,Arm,arm_extension,imu,other,healthy,M,3,foundational
+126,R004556,10.3389/fnbot.2023.1161007,2023,Arm,arm_extension,other,other,healthy,B,6,other
+127,R003345,10.1371/journal.pone.0289549,2023,Arm,arm_extension,other,other,healthy,F,3,foundational
+131,R002210,10.1109/embc40787.2023.10340270,2023,Arm,arm_extension,vision,other,healthy,B,5,foundational
+132,R006401,10.18280/mmep.100316,2023,Arm,arm_extension,imu,trial,mixed,F,3,foundational
+133,R003503,10.3390/s23020673,2023,Arm,arm_extension,other,other,healthy,F,2,foundational
+134,,10.1109/tbme.2025.3575202,2025,Arm,arm_common,vision,trial,healthy,M,3,foundational
+137,R001884,10.1109/imoc65414.2025.11365718,2025,Mixed arm-hand,outside_B_D,imu,other,,F,5,foundational
+138,R001928,10.1109/tnsre.2026.3692027,2026,Hand/wrist,hand_common,contact,other,mixed,MB,7,limb
+139,R002008,10.1109/sensors59705.2025.11330295,2025,Hand/wrist,hand_common,other,other,healthy,F,3,foundational
+140,R002027,10.1109/tim.2025.3552811,2025,Hand/wrist,hand_common,other,trial,healthy,MB,3,foundational
+141,R002273,10.1109/tmech.2024.3386929,2025,Hand/wrist,hand_common,other,trial,healthy,M,3,foundational
+142,R002275,10.1109/robosoft67810.2026.11522910,2026,Hand/wrist,hand_common,other,trial,healthy,M,3,foundational
+143,R002299,10.1109/jsen.2025.3546214,2025,Hand/wrist,hand_common,imu,trial,mixed,M,7,limb
+144,R002319,10.1109/access.2026.3677129,2026,Hand/wrist,hand_common,combined,trial,healthy,B,6,foundational
+145,R007243,10.1109/jsen.2026.3687861,2026,Hand/wrist,hand_common,other,trial,healthy,MB,3,foundational
+146,R007293,10.1088/1741-2552/ae4653,2026,Hand/wrist,hand_common,other,trial,healthy,F,3,foundational

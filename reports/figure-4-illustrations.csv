@@ -1,0 +1,7 @@
+figure_row,illustration,candidate_inventory_id,database_record_id,doi,screening_disposition
+1,Object transfer with a prosthetic hand,99,R001718,10.1109/tnsre.2025.3555100,other scope exclusion
+2,Robot bottle pickup and pouring,62,R007339,10.3390/s24092827,other scope exclusion
+5,Real-time grip-force estimation,22,R001970,10.1109/access.2026.3692583,other scope exclusion
+5,Real-time grip-force estimation,91,R000372,10.1109/icra55743.2025.11128839,other scope exclusion
+10,Hand-control models,12,R001768,10.1109/iconstem65670.2025.11374762,other scope exclusion
+12,Contact-to-vibration prototype,43,R002376,10.1109/iceca66444.2025.11383087,unclear contribution
