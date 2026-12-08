@@ -2,6 +2,14 @@
 
 The database search took place on 17 June 2026. This page reconstructs the recorded screening decisions. The publication windows were revised during screening to reduce the predominance of hand-only work. The figures below describe the corpus obtained under that decision. The original two-branch flow below is retained so that the later reassessment can be followed by record ID.
 
+## Explicit exoskeleton applications
+
+Of the 913 upper-limb records, 189 were excluded under the screening category `explicit exoskeleton application`. The [screening ledger](records.csv) lists these records under `reason_or_final_outcome`. The code records the application named as the reason for exclusion. The type of testing varied across records.
+
+For example, [R000006](https://doi.org/10.1109/LRA.2023.3330678) tested shared control of a worn upper-limb exoskeleton. [R000215](https://doi.org/10.1109/BioRob60516.2024.10719824) measured muscle activity and grip force in six healthy workers and described active control of an industrial wrist exoskeleton as future work. On 8 December 2026 the authors confirmed that R000215 retains its original exclusion under this code.
+
+The [included inventory](../reports/included.csv) provides contrasting device examples. [R003018](https://doi.org/10.1109/TNSRE.2025.3549376) supported the forearm at the robot's end effector (Section II-B, Fig. 1), and [R004697](https://doi.org/10.1016/j.mechatronics.2025.103450) used a two-degree-of-freedom end-effector robot with a forearm support (Section 2.1, Fig. 1a). Both were included as rehabilitation robot studies. [R004723](https://doi.org/10.1007/s00521-024-10001-y) was retained as a control simulation. These cases document the recorded decisions. The historical ledger provides no finer device-level rule for all 189 exclusions.
+
 ## What happened to the 144 records from 2023?
 
 The 535 records comprised 144 from 2023 and 391 from 2024–2026. Excluding 20 reviews from the latter branch left 371 original reports for retrieval. All 144 records from 2023 were reconsidered. At the title/abstract step, 123 were excluded. Of these, 101 were coded as hand/wrist-only and outside the revised window, seven did not show an additional modality, eight were outside the original scope, and seven were reviews. Thirteen went directly into the working inventory for later full-text assessment. Eight uncertain cases received a targeted full-text check. All 21 full texts were obtained.
