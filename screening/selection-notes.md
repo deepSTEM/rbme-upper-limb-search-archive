@@ -69,7 +69,7 @@ The [updated inventory](../reports/included.csv) identifies 31 arm, 54 hand/wris
 
 For database reports, eligibility and the common 2025–2026 analysis use the publication year of the database record retained at deduplication. The retained ID can be traced to its original export in the [import map](../deduplication/import-map.csv). If duplicate exports supplied different years, the retained record supplied the year. A retrospective check matched all 4,859 screened records to their retained export years and all 97 database-derived inclusions to the screening ledger. Eighteen duplicate groups had different export years; none contributed a report to the final synthesis. The one author-identified inclusion was published online and assigned to a journal issue in 2025.
 
-The table gives the two cases raised in review and three further examples. Online publication and issue assignment are separate events. The last column explains the effect of using the online year for that individual report. This comparison does not reconstruct the corpus that a new search using first-online dates would retrieve.
+The table gives the two cases raised in review and four further examples. Online publication and issue assignment are separate events. The last column explains the effect of using the online year for that individual report. This comparison does not reconstruct the corpus that a new search using first-online dates would retrieve.
 
 | Retained record / inventory | Database export and screening year | First online | Journal issue or volume | Effect on this report |
 |---|---|---|---|---|
@@ -78,3 +78,4 @@ The table gives the two cases raised in review and three further examples. Onlin
 | [R002028 / 39](https://doi.org/10.1109/TFUZZ.2024.3438805), hand/wrist | IEEE Xplore Q23, 2025 | 6 Aug 2024 | Aug 2025, vol. 33(8) | Included under the recorded year. The online year falls before the hand-only cutoff. |
 | [R005937 / 102](https://doi.org/10.1016/j.bspc.2024.107223), hand/wrist | Scopus S1, 2025 | 23 Nov 2024 | Mar 2025, vol. 101 | Included under the recorded year. The online year falls before the hand-only cutoff. |
 | [R004757 / 98](https://doi.org/10.1109/TASE.2024.3415650), arm | Scopus main, 2025 | [24 Jun 2024](https://repository.essex.ac.uk/38646/) | 2025, vol. 22 | Both years qualify for the extended window. Only the recorded year qualifies for the common window. |
+| [R002013 / 121](https://doi.org/10.1109/TFUZZ.2022.3198172), mixed arm–hand | IEEE Xplore Q23, 2023 | 11 Aug 2022 | Apr 2023, vol. 31(4) | Included in the extended window under the recorded year. The online year falls before its 2023 cutoff. Neither year qualifies for the common window. |
