@@ -251,7 +251,6 @@ form_counts = Counter(r["author_decision_on_61_record_form"] for r in revised)
 new_expected.update({(subset, "author form: "+form_labels[k]): v for k,v in form_counts.items()})
 new_expected.update({(subset, "terminal: "+k): v for k,v in Counter(r["current_outcome"] for r in revised).items()})
 assert current_flow == new_expected
-assert len(flow) == len(old_expected)+len(new_expected)
 print("Reopened 61 original exclusions (including all five priority forms): 10 included, 4 outside the window, 47 excluded.")
 print("Current inclusion: 97 database-derived reports and one author-identified report; 98 total, 76 in 2025–2026.")
 
@@ -288,3 +287,68 @@ target = bib_ids - raw
 assert len(target) == 18 and target == present("dec07_targeted_18_by_eid") == present("dec07_targeted_18_positive_blocks_year_language")
 assert all(r["dec07_targeted_18_with_logged_exclusions"] == ("0" if r["eid"] in target else "") for r in scopus_live)
 print("Scopus main exports: 284 shared, 4 CSV-only and 30 BibTeX-only. December replay: 325 under the logged conditions.")
+
+
+# Check the figure's reconciled counts using each record's database year and final disposition.
+figure_rows = [r for r in flow if r["phase"] == "reconciled Fig. 1(b)"]
+figure = {(r["source"], r["stage"]): int(r["count"]) for r in figure_rows}
+assert len(figure) == len(figure_rows)
+checked = {}
+def count(source, stage, value):
+    checked[source, stage] = value
+
+reasons = Counter(row["reason_or_final_outcome"] for row in screened)
+in_window = sum(row["year"] in {"2023", "2024", "2025", "2026"} for row in screened)
+upper = in_window - reasons["outside upper-limb scope"] - reasons["body region previously unclear; author confirmed exclusion"]
+reasons_early = {stage: reasons[stage] for stage in (
+    "explicit exoskeleton application", "clinical or outcome assessment",
+    "indirect or non-motion method", "retracted")}
+reasons_early["former sensor category excluded"] = len(audit) - len(new_reports)
+for stage, value in {
+        "records screened": len(screened), "records within 2023–2026": in_window,
+        "outside upper-limb scope": reasons["outside upper-limb scope"],
+        "excluded following anatomical review": reasons["body region previously unclear; author confirmed exclusion"],
+        "upper-limb records": upper, "upper-limb screening exclusions": sum(reasons_early.values()), **reasons_early}.items():
+    count("database", stage, value)
+
+assert Counter(r["year"] for r in new_reports.values()) == {"2025": 5, "2026": 5}
+assert set(new_reports).isdisjoint(old_db_by_id)
+assert all(audit[k]["basis_documented_in_prepared_form"] == "targeted full-text check" for k in new_reports)
+pooled = Counter()
+for branch in ("2024–2026", "2023"):
+    original_reports = [r for r in db if r["branch"] == branch]
+    added_ids = {k for k, r in new_reports.items() if ("2023" if r["year"] == "2023" else "2024–2026") == branch}
+    sought_ids = {r["database_record_id"] for r in original_reports} | added_ids
+    disposition = Counter(r["final_disposition"] for r in original_reports)
+    disposition["included"] += len(added_ids)
+    excluded_before = len(later_reviews) if branch == "2024–2026" else len(by_id) - len(early_full)
+    inventory = sum(bool(r["inventory_id"]) for r in original_reports) + len(added_ids)
+    assessed = len(sought_ids) - disposition["not retrieved"]
+    values = {k: disposition[k] for k in ("single modality", "validation only", "unclear contribution",
+                                        "outside final windows", "other scope exclusion")}
+    values.update({
+        "records retained": len(sought_ids) + excluded_before,
+        "excluded within branches before retrieval": excluded_before,
+        "reports sought": len(sought_ids), "reports not retrieved": disposition["not retrieved"],
+        "reports assessed": assessed, "reports carried into final eligibility assessment": inventory,
+        "excluded at final eligibility assessment": inventory - disposition["included"],
+        "reports excluded after retrieval": assessed - disposition["included"],
+        "included reports": disposition["included"],
+    })
+    for stage, value in values.items():
+        count("database " + branch, stage, value)
+    pooled.update(values)
+    if branch == "2024–2026":
+        count("database " + branch, "multisource candidates before hand-only window",
+              inventory + disposition["outside final windows"])
+for stage, value in pooled.items():
+    count("database", stage, value)
+assert upper - sum(reasons_early.values()) == pooled["records retained"]
+count("authors’ previous research", "reports identified and assessed", len(other))
+for stage, disposition in [("included reports", "included"), ("context only", "context only")]:
+    count("authors’ previous research", stage, sum(r["final_disposition"] == disposition for r in other))
+count("all sources", "reports included in synthesis", len(current_inventory))
+assert checked == figure
+assert len(flow) == len(old_expected) + len(new_expected) + len(figure)
+assert pooled["included reports"] + checked["authors’ previous research", "included reports"] == len(current_inventory)
+print("Reconciled Fig. 1(b): 913 upper-limb records, 545 retained, 97 from databases and 98 overall.")

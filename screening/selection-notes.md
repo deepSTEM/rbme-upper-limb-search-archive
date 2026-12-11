@@ -1,6 +1,25 @@
-# Original screening and the sensor-category reassessment
+# Reconciled study selection and original screening decisions
 
 The database search took place on 17 June 2026. This page reconstructs the recorded screening decisions. The publication windows were revised during screening to reduce the predominance of hand-only work. The figures below describe the corpus obtained under that decision. The original two-branch flow below is retained so that the later reassessment can be followed by record ID.
+
+## Reconciled flow for Fig. 1(b)
+
+The figure reports final decisions by database publication year. Of 4,859 records screened, 1,619 fell in 2023–2026. The exclusion of 556 outside scope and 150 after anatomical review left 913 upper-limb records. Of these, 368 were excluded (189 explicit exoskeleton applications, 101 clinical or outcome assessments, 26 indirect or non-motion methods, one retraction and 51 from the former sensor category). The 51 comprise 47 exclusions on reassessment and four technically eligible hand-only reports outside the publication window. The ten eligible sensor records had targeted full-text checks and are included in the 2024–2026 column (five in 2025 and five in 2026).
+
+| Stage | 2024–2026 | 2023 | Both |
+| --- | ---: | ---: | ---: |
+| Records retained after screening the 913 | 401 | 144 | 545 |
+| Excluded before retrieval within these branches | 20 | 123 | 143 |
+| Reports sought | 381 | 21 | 402 |
+| Full texts unavailable | 9 | 0 | 9 |
+| Reports assessed | 372 | 21 | 393 |
+| Reports carried into final eligibility assessment | 126 | 17 | 143 |
+| Excluded at final eligibility assessment | 42 | 4 | 46 |
+| Database reports included | 84 | 13 | 97 |
+
+From the 372 assessed in 2024–2026, 174 used a single modality, 13 used the additional source only for validation and eight had an unclear contribution. This left 177 multisource candidates. Removing 51 hand-only reports from 2024 left 126 for final assessment. In 2023, 13 reports entered the inventory directly and four of eight targeted checks yielded further entries. Three hand-only reports and one validation-only report were excluded at this step. Final assessment excluded 39 reports on scope (35 and four, respectively) and seven later-branch reports with an unclear contribution. One of three author-identified reports qualified, bringing the total to 98.
+
+The 296 full-text exclusions comprise 174 single-modality, 14 validation-only, 15 unclear-contribution, 54 publication-window and 39 other scope exclusions. The four sensor records excluded on publication year are already among the 368 earlier exclusions. Each database report occupies one route in these reconciled counts. The original retrieval ledger accounts for 392 records sought, and the ten additional eligible IDs are traceable in the [reassessment ledger](sensor-reassessment.csv) and [source evidence](../reports/reassessment-evidence.csv). Other targeted checks supporting earlier screening exclusions remain documented in the reassessment ledger. The [flow file](flow.csv) identifies the current figures with the phase `reconciled Fig. 1(b)`; earlier phases preserve the decisions in their original order.
 
 ## Explicit exoskeleton applications
 
@@ -12,7 +31,7 @@ The [included inventory](../reports/included.csv) provides contrasting device ex
 
 ## What happened to the 144 records from 2023?
 
-The 535 records comprised 144 from 2023 and 391 from 2024–2026. Excluding 20 reviews from the latter branch left 371 original reports for retrieval. All 144 records from 2023 were reconsidered. At the title/abstract step, 123 were excluded. Of these, 101 were coded as hand/wrist-only and outside the revised window, seven did not show an additional modality, eight were outside the original scope, and seven were reviews. Thirteen went directly into the working inventory for later full-text assessment. Eight uncertain cases received a targeted full-text check. All 21 full texts were obtained.
+In the original screening, the 535 records comprised 144 from 2023 and 391 from 2024–2026. Excluding 20 reviews from the latter branch left 371 original reports for retrieval. All 144 records from 2023 were reconsidered. At the title/abstract step, 123 were excluded. Of these, 101 were coded as hand/wrist-only and outside the revised window, seven did not show an additional modality, eight were outside the original scope, and seven were reviews. Thirteen went directly into the working inventory for later full-text assessment. Eight uncertain cases received a targeted full-text check. All 21 full texts were obtained.
 
 | Route among the 21 full texts | Entered the working inventory | Excluded before entering the inventory | Included after inventory reassessment | Excluded at inventory reassessment |
 | --- | ---: | ---: | ---: | ---: |
