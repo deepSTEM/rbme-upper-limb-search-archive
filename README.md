@@ -38,7 +38,7 @@ The first author screened titles and abstracts. The first and second authors joi
 
 Of the 4,859 records screened, 1,619 dated from 2023–2026. After 556 outside-scope exclusions and 150 exclusions following anatomical review, 913 upper-limb records remained. Screening excluded 368 (189 explicit exoskeleton applications, 101 clinical or outcome assessments, 26 indirect or non-motion methods, one retraction and 51 from the former sensor category). This left **545 records**.
 
-The 2024–2026 branch had 401 records and yielded 84 database reports. The 2023 branch had 144 records and yielded 13. Together they account for **97 database reports**. Of three reports identified from the authors’ previous research, the gaze–muscle fusion study qualified, bringing the total to **98**. The two activation–deformation studies provided mechanistic context.
+The 2024–2026 branch had 401 records and yielded 84 database reports. The 2023 branch had 144 records and yielded 13. Together they account for **97 database reports**. Of [three reports recommended by the author](screening/selection-notes.md#author-recommended-reports), the gaze–muscle fusion study qualified, bringing the total to **98**. The two activation–deformation studies provided mechanistic context.
 
 The [reconciled flow by year](screening/selection-notes.md#reconciled-flow-for-fig-1b) gives the retrieval, assessment and exclusion counts. It includes the ten eligible sensor-reassessment records in their publication-year branch. The [61 reassessment decisions](screening/sensor-reassessment.csv), the [original retrieval ledger](screening/full-text.csv) and the [original 2023 branch](screening/records-2023.csv) document when and why each decision was made. No additional database search was performed.
 

@@ -66,6 +66,10 @@ The 133-report working inventory comprised 116 reports from the later branch (16
 
 The separate assessment of the authors’ three previous reports yielded one inclusion. The original synthesis therefore comprised 87 database-derived reports and one author-identified report.
 
+## Author-recommended reports
+
+The author recalls recommending the three reports listed as [inventory IDs 134–136 in the full-text ledger](full-text.csv) on **10 November 2026**. No contemporaneous record of the recommendation date is available. Report 134 was included. Reports 135 and 136 were assessed for context and excluded from the synthesis.
+
 ## Sensor-category reassessment
 
 Commercially available and custom-built sensors were eligible under the revised criteria. The authors revisited 61 original screening exclusions filed under the combined sensor category. All 61 had distinct database record IDs. None had previously appeared in the 392-record database retrieval branch or the original 88-report inventory. An additional five-line priority form covered five of the same records.
